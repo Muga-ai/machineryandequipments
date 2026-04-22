@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luke Muga | Industrial Machinery Sales — Nairobi, Kenya</title>
+<meta name="description" content="Need a generator, cleaning machine, construction equipment or power tools in Kenya? Talk to Luke Muga — industrial machinery sales expert with hands-on technical experience across Nairobi and Mombasa.">
+<meta name="keywords" content="generator Kenya, cleaning machines Nairobi, construction equipment Kenya, power tools Nairobi, garage equipment, industrial machinery Kenya">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --navy: #0B1F3A;
+    --navy-mid: #162E50;
+    --steel: #1A5276;
+    --copper: #C0762A;
+    --copper-light: #E8943A;
+    --cream: #F8F4EE;
+    --off-white: #FDFCFA;
+    --gray: #6B7280;
+    --light-border: #E5DDD4;
+    --text: #1C1C1C;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--off-white);
+    color: var(--text);
+    overflow-x: hidden;
+  }
+
+  /* ── NAVBAR ── */
+  nav {
+    position: fixed; top: 0; width: 100%; z-index: 100;
+    background: rgba(11,31,58,0.96);
+    backdrop-filter: blur(10px);
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 5vw;
+    height: 64px;
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+  }
+  .nav-logo {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.1rem;
+    color: #fff;
+    letter-spacing: 0.01em;
+  }
+  .nav-logo span { color: var(--copper-light); }
+  .nav-links { display: flex; gap: 2rem; list-style: none; }
+  .nav-links a {
+    color: rgba(255,255,255,0.75);
+    text-decoration: none;
+    font-size: 0.88rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--copper-light); }
+  .nav-cta {
+    background: var(--copper);
+    color: #fff !important;
+    padding: 8px 20px;
+    border-radius: 4px;
+    font-weight: 600 !important;
+    transition: background 0.2s !important;
+  }
+  .nav-cta:hover { background: var(--copper-light) !important; color: #fff !important; }
+
+  /* hamburger */
+  .hamburger { display: none; cursor: pointer; flex-direction: column; gap: 5px; }
+  .hamburger span { display: block; width: 24px; height: 2px; background: #fff; transition: all 0.3s; }
+
+  /* ── HERO ── */
+  #hero {
+    min-height: 100vh;
+    background: var(--navy);
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    padding: 100px 5vw 60px;
+  }
+
+  .hero-bg-grid {
+    position: absolute; inset: 0; z-index: 0;
+    background-image:
+      linear-gradient(rgba(192,118,42,0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(192,118,42,0.06) 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+
+  .hero-bg-circle {
+    position: absolute;
+    width: 600px; height: 600px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(26,82,118,0.35) 0%, transparent 70%);
+    right: -100px; top: 50%; transform: translateY(-50%);
+    z-index: 0;
+  }
+
+  .hero-content {
+    position: relative; z-index: 1;
+    max-width: 700px;
+  }
+
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(192,118,42,0.15);
+    border: 1px solid rgba(192,118,42,0.4);
+    color: var(--copper-light);
+    font-size: 0.8rem; font-weight: 600;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    padding: 6px 14px; border-radius: 20px;
+    margin-bottom: 28px;
+    animation: fadeUp 0.6s ease forwards;
+  }
+
+  .hero-badge::before { content: '●'; font-size: 0.6rem; animation: pulse 2s infinite; }
+
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.3} }
+
+  h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(2.4rem, 5vw, 4rem);
+    color: #fff;
+    line-height: 1.1;
+    margin-bottom: 12px;
+    animation: fadeUp 0.6s 0.1s ease both;
+  }
+  h1 em { color: var(--copper-light); font-style: normal; }
+
+  .hero-sub {
+    font-size: clamp(1rem, 2vw, 1.25rem);
+    color: rgba(255,255,255,0.6);
+    line-height: 1.6;
+    margin-bottom: 40px;
+    animation: fadeUp 0.6s 0.2s ease both;
+  }
+
+  .hero-actions {
+    display: flex; gap: 14px; flex-wrap: wrap;
+    animation: fadeUp 0.6s 0.3s ease both;
+  }
+
+  .btn-primary {
+    background: var(--copper);
+    color: #fff;
+    padding: 14px 30px;
+    border-radius: 5px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.15s;
+    display: inline-block;
+  }
+  .btn-primary:hover { background: var(--copper-light); transform: translateY(-2px); }
+
+  .btn-secondary {
+    background: transparent;
+    color: rgba(255,255,255,0.8);
+    padding: 14px 30px;
+    border-radius: 5px;
+    border: 1px solid rgba(255,255,255,0.25);
+    font-size: 0.95rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: border-color 0.2s, color 0.2s, transform 0.15s;
+    display: inline-block;
+  }
+  .btn-secondary:hover { border-color: var(--copper-light); color: var(--copper-light); transform: translateY(-2px); }
+
+  .hero-stats {
+    display: flex; gap: 40px; flex-wrap: wrap;
+    margin-top: 60px; padding-top: 40px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    animation: fadeUp 0.6s 0.4s ease both;
+  }
+  .stat-item { display: flex; flex-direction: column; }
+  .stat-num {
+    font-family: 'DM Serif Display', serif;
+    font-size: 2rem; color: var(--copper-light); line-height: 1;
+  }
+  .stat-label { font-size: 0.82rem; color: rgba(255,255,255,0.5); margin-top: 4px; text-transform: uppercase; letter-spacing: 0.06em; }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ── SECTION SHARED ── */
+  section { padding: 90px 5vw; }
+  .section-label {
+    font-size: 0.78rem; font-weight: 700; letter-spacing: 0.16em;
+    text-transform: uppercase; color: var(--copper);
+    margin-bottom: 12px;
+  }
+  .section-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+    color: var(--navy);
+    line-height: 1.2;
+    margin-bottom: 16px;
+  }
+  .section-title em { color: var(--copper); font-style: normal; }
+  .section-body {
+    font-size: 1.05rem; color: var(--gray);
+    line-height: 1.75; max-width: 600px;
+  }
+
+  /* ── ABOUT ── */
+  #about { background: var(--cream); }
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    max-width: 1100px; margin: 0 auto;
+  }
+  .about-card {
+    background: var(--navy);
+    border-radius: 12px;
+    padding: 48px 44px;
+    position: relative;
+    overflow: hidden;
+  }
+  .about-card::before {
+    content: '';
+    position: absolute;
+    top: -30px; right: -30px;
+    width: 120px; height: 120px;
+    border-radius: 50%;
+    background: rgba(192,118,42,0.15);
+  }
+  .about-card-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.6rem; color: #fff;
+    margin-bottom: 20px;
+  }
+  .about-card-title span { color: var(--copper-light); }
+  .about-card p { color: rgba(255,255,255,0.65); line-height: 1.7; font-size: 0.97rem; margin-bottom: 16px; }
+  .about-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+  .tag {
+    background: rgba(192,118,42,0.15);
+    border: 1px solid rgba(192,118,42,0.3);
+    color: var(--copper-light);
+    font-size: 0.78rem; font-weight: 600;
+    padding: 4px 12px; border-radius: 20px;
+  }
+
+  /* ── PRODUCTS / CATEGORIES ── */
+  #products { background: #fff; }
+  .products-intro { max-width: 1100px; margin: 0 auto 50px; }
+  .products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 24px;
+    max-width: 1100px; margin: 0 auto;
+  }
+  .product-card {
+    background: var(--off-white);
+    border: 1px solid var(--light-border);
+    border-radius: 10px;
+    padding: 32px 28px;
+    transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+    cursor: default;
+  }
+  .product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px rgba(11,31,58,0.1);
+    border-color: var(--copper);
+  }
+  .product-icon {
+    font-size: 2rem; margin-bottom: 16px;
+    width: 56px; height: 56px;
+    display: flex; align-items: center; justify-content: center;
+    background: var(--cream);
+    border-radius: 10px;
+    border: 1px solid var(--light-border);
+  }
+  .product-card h3 { font-size: 1.05rem; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+  .product-card p { font-size: 0.9rem; color: var(--gray); line-height: 1.6; }
+  .product-examples {
+    margin-top: 14px;
+    font-size: 0.8rem;
+    color: var(--copper);
+    font-weight: 600;
+  }
+
+  /* ── WHY WORK WITH ME ── */
+  #why { background: var(--navy); }
+  #why .section-title { color: #fff; }
+  #why .section-body { color: rgba(255,255,255,0.6); }
+  .why-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 24px;
+    max-width: 1100px; margin: 48px auto 0;
+  }
+  .why-card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 10px;
+    padding: 30px 26px;
+    transition: background 0.25s, border-color 0.25s;
+  }
+  .why-card:hover {
+    background: rgba(192,118,42,0.1);
+    border-color: rgba(192,118,42,0.35);
+  }
+  .why-num {
+    font-family: 'DM Serif Display', serif;
+    font-size: 2.4rem; color: rgba(192,118,42,0.25);
+    line-height: 1; margin-bottom: 12px;
+  }
+  .why-card h3 { font-size: 1rem; font-weight: 700; color: #fff; margin-bottom: 8px; }
+  .why-card p { font-size: 0.88rem; color: rgba(255,255,255,0.55); line-height: 1.6; }
+
+  /* ── TESTIMONIALS ── */
+  #testimonials { background: var(--cream); }
+  .testi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 24px;
+    max-width: 1100px; margin: 48px auto 0;
+  }
+  .testi-card {
+    background: #fff;
+    border: 1px solid var(--light-border);
+    border-radius: 10px;
+    padding: 32px 28px;
+    position: relative;
+  }
+  .testi-card::before {
+    content: '"';
+    position: absolute; top: 16px; left: 22px;
+    font-family: 'DM Serif Display', serif;
+    font-size: 4rem; color: var(--light-border);
+    line-height: 1;
+  }
+  .testi-card p { font-size: 0.95rem; color: #333; line-height: 1.7; padding-top: 20px; }
+  .testi-author {
+    margin-top: 20px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--navy);
+  }
+  .testi-author span { font-weight: 400; color: var(--gray); }
+
+  /* ── LEAD FORM ── */
+  #contact {
+    background: linear-gradient(135deg, var(--navy-mid) 0%, var(--navy) 100%);
+    padding: 90px 5vw;
+  }
+  .contact-wrapper {
+    max-width: 1100px; margin: 0 auto;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 60px;
+    align-items: start;
+  }
+  .contact-info .section-title { color: #fff; }
+  .contact-info .section-body { color: rgba(255,255,255,0.55); }
+  .contact-detail {
+    display: flex; align-items: flex-start; gap: 14px;
+    margin-top: 28px; color: rgba(255,255,255,0.7);
+    font-size: 0.95rem;
+  }
+  .contact-detail .icon {
+    width: 40px; height: 40px;
+    background: rgba(192,118,42,0.2);
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.1rem; flex-shrink: 0;
+  }
+  .contact-detail a { color: var(--copper-light); text-decoration: none; }
+  .contact-detail a:hover { text-decoration: underline; }
+
+  .lead-form {
+    background: #fff;
+    border-radius: 12px;
+    padding: 44px 40px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.25);
+  }
+  .lead-form h3 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.5rem; color: var(--navy);
+    margin-bottom: 6px;
+  }
+  .lead-form .sub { font-size: 0.88rem; color: var(--gray); margin-bottom: 28px; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+  .form-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
+  label { font-size: 0.82rem; font-weight: 600; color: var(--navy); letter-spacing: 0.03em; }
+  input, select, textarea {
+    border: 1.5px solid #e0e0e0;
+    border-radius: 6px;
+    padding: 11px 14px;
+    font-size: 0.93rem;
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: #fff;
+    transition: border-color 0.2s;
+    width: 100%;
+  }
+  input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: var(--copper);
+    box-shadow: 0 0 0 3px rgba(192,118,42,0.1);
+  }
+  textarea { resize: vertical; min-height: 100px; }
+  .form-submit {
+    width: 100%;
+    background: var(--copper);
+    color: #fff;
+    border: none;
+    padding: 15px;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+    letter-spacing: 0.02em;
+    font-family: 'DM Sans', sans-serif;
+  }
+  .form-submit:hover { background: var(--copper-light); transform: translateY(-2px); }
+  .form-note { font-size: 0.78rem; color: var(--gray); margin-top: 10px; text-align: center; }
+
+  /* success message */
+  .form-success {
+    display: none;
+    text-align: center;
+    padding: 40px 20px;
+  }
+  .form-success .check { font-size: 3rem; margin-bottom: 16px; }
+  .form-success h4 { font-size: 1.2rem; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+  .form-success p { color: var(--gray); font-size: 0.93rem; }
+
+  /* ── FLOATING WHATSAPP ── */
+  .wa-float {
+    position: fixed;
+    bottom: 28px; right: 28px;
+    width: 58px; height: 58px;
+    background: #25D366;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 4px 20px rgba(37,211,102,0.5);
+    text-decoration: none;
+    z-index: 99;
+    transition: transform 0.2s;
+  }
+  .wa-float:hover { transform: scale(1.1); }
+  .wa-float svg { width: 30px; height: 30px; fill: #fff; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: #07141F;
+    color: rgba(255,255,255,0.45);
+    padding: 36px 5vw;
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 12px;
+    font-size: 0.83rem;
+  }
+  footer a { color: var(--copper-light); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 768px) {
+    .nav-links { display: none; flex-direction: column; position: absolute; top: 64px; left: 0; right: 0; background: var(--navy); padding: 20px 5vw; gap: 16px; }
+    .nav-links.open { display: flex; }
+    .hamburger { display: flex; }
+    .about-grid, .contact-wrapper { grid-template-columns: 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+    .lead-form { padding: 32px 24px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="nav-logo">Luke <span>Muga</span></div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#products">Products</a></li>
+    <li><a href="#why">Why Me</a></li>
+    <li><a href="#contact" class="nav-cta">Get a Quote</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger" onclick="document.getElementById('navLinks').classList.toggle('open')">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg-grid"></div>
+  <div class="hero-bg-circle"></div>
+  <div class="hero-content">
+    <div class="hero-badge">Available Now — Nairobi & Mombasa</div>
+    <h1>Industrial Machinery<br>You Can Trust — <em>Delivered & Installed</em></h1>
+    <p class="hero-sub">Generators, cleaning machines, construction equipment, power tools and garage machinery — sourced, supplied and serviced across Kenya. Talk to someone who actually knows how these machines work.</p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn-primary">Request a Quote →</a>
+      <a href="https://wa.me/254711378910?text=Hi%20Luke%2C%20I%20need%20industrial%20machinery" target="_blank" class="btn-secondary">💬 WhatsApp Me</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-num">5+</span>
+        <span class="stat-label">Years Experience</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">3</span>
+        <span class="stat-label">Countries Served</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">100+</span>
+        <span class="stat-label">Happy Clients</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">24/7</span>
+        <span class="stat-label">AfterSales Support</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-grid">
+    <div>
+      <p class="section-label">Who I Am</p>
+      <h2 class="section-title">Sales Expert.<br><em>Technical Specialist.</em></h2>
+      <p class="section-body">I'm Luke Muga — a machinery sales professional based in Nairobi with hands-on experience selling, installing and commissioning industrial equipment across Kenya. My background in pneumatic vacuum lift systems gave me something most sales reps don't have: I can walk into a site, assess what's needed, install it, and train the operator. That technical credibility closes deals faster.</p>
+      <p class="section-body" style="margin-top:16px;">My existing network spans construction firms, factories, hospitals, car washes, farms and institutions in Nairobi and Mombasa — all active prospects for the machinery I represent.</p>
+    </div>
+    <div class="about-card">
+      <h3 class="about-card-title">The <span>Advantage</span></h3>
+      <p>Most machinery vendors send you a sales rep who reads from a brochure. I've personally assembled and repaired the equipment I sell. That difference matters when you need a real recommendation — not just a pitch.</p>
+      <p>When you work with me, you get pre-sale consultation, expert product matching, installation support and post-sale follow-through. One point of contact, full accountability.</p>
+      <div class="about-tags">
+        <span class="tag">Nairobi</span>
+        <span class="tag">Mombasa</span>
+        <span class="tag">Technical Know-How</span>
+        <span class="tag">Free Site Assessment</span>
+        <span class="tag">After-Sales Service</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products">
+  <div class="products-intro">
+    <p class="section-label">What I Can Source For You</p>
+    <h2 class="section-title">The Right Machine,<br><em>Every Time</em></h2>
+    <p class="section-body">I work with Kenya's leading industrial machinery suppliers to get you quality equipment at competitive prices — with installation included where applicable.</p>
+  </div>
+  <div class="products-grid">
+    <div class="product-card">
+      <div class="product-icon">⚡</div>
+      <h3>Power Generators</h3>
+      <p>Diesel and petrol generators for residential, commercial and industrial use. Silent sets, open sets, single and three-phase options available.</p>
+      <div class="product-examples">6.5KVA → 37.5KVA & beyond</div>
+    </div>
+    <div class="product-card">
+      <div class="product-icon">🧹</div>
+      <h3>Cleaning Machines</h3>
+      <p>Industrial floor scrubbers, road sweepers, pressure washers and car wash machines for commercial facilities, malls, hotels and garages.</p>
+      <div class="product-examples">Floor scrubbers · Pressure washers · Sweepers</div>
+    </div>
+    <div class="product-card">
+      <div class="product-icon">🏗️</div>
+      <h3>Construction Machines</h3>
+      <p>Concrete mixers, concrete hoists, earth augers, cabro cutters and welding machines for contractors and construction companies.</p>
+      <div class="product-examples">Mixers · Hoists · Welders · Cutters</div>
+    </div>
+    <div class="product-card">
+      <div class="product-icon">🔧</div>
+      <h3>Power Tools & Equipment</h3>
+      <p>Professional-grade rotary hammers, jigsaws, cut-off saws, routers and tool kits for tradespeople and industrial workshops.</p>
+      <div class="product-examples">800W → 2100W range</div>
+    </div>
+    <div class="product-card">
+      <div class="product-icon">🚗</div>
+      <h3>Garage Equipment</h3>
+      <p>Tyre vulcanizers, wheel balancers, optical wheel alignment, oil drainers, air compressors and engine cranes for auto repair shops.</p>
+      <div class="product-examples">Vulcanizers · Wheel balancers · Compressors</div>
+    </div>
+    <div class="product-card">
+      <div class="product-icon">🌿</div>
+      <h3>Agricultural Machines</h3>
+      <p>Lawn mowers, feed choppers, irrigation sets, posho mills, oil pressing machines and earth augers for farms and agri-businesses.</p>
+      <div class="product-examples">Choppers · Irrigation · Posho mills</div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY ME -->
+<section id="why">
+  <div style="max-width:1100px; margin:0 auto;">
+    <p class="section-label" style="color:var(--copper-light);">Why Choose Luke Muga</p>
+    <h2 class="section-title">You're Not Just Buying<br><em>a Machine</em></h2>
+    <p class="section-body">You're buying expertise, reliability and a long-term partnership. Here's what sets me apart from the average machinery salesperson.</p>
+  </div>
+  <div class="why-grid">
+    <div class="why-card">
+      <div class="why-num">01</div>
+      <h3>Technical Hands-On Experience</h3>
+      <p>I have personally installed and commissioned industrial equipment — so I can advise you honestly on what your application actually needs.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-num">02</div>
+      <h3>Warm Network Across Kenya</h3>
+      <p>Years of building relationships with contractors, facilities managers, farmers and business owners across Nairobi and Mombasa means faster introductions and trusted referrals.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-num">03</div>
+      <h3>Proven Lead Generation</h3>
+      <p>I built my own website and social media presence that generates real inbound enquiries. I can do the same for any business I work with.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-num">04</div>
+      <h3>Full Sales Cycle Ownership</h3>
+      <p>From first contact through demo, negotiation, close and after-sales support — I own the entire relationship and don't drop the ball after the invoice is paid.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-num">05</div>
+      <h3>Pan-African Market Exposure</h3>
+      <p>Having operated in Nigeria, Kenya and Ghana, I understand how to navigate different markets, build trust across cultures and manage cross-border deals.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-num">06</div>
+      <h3>Results-Oriented Mindset</h3>
+      <p>I measure my success by revenue generated, not activity. Every call, visit and campaign is aimed at one outcome: closed business.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div style="max-width:1100px; margin:0 auto;">
+    <p class="section-label">Client Feedback</p>
+    <h2 class="section-title">What Clients <em>Say</em></h2>
+  </div>
+  <div class="testi-grid">
+    <div class="testi-card">
+      <p>Luke didn't just sell us an elevator — he came to site, assessed the space, and handled the installation himself. The machine has been running without issues for over a year. Exactly what we needed.</p>
+      <div class="testi-author">Construction Director <span>— Nairobi Developer</span></div>
+    </div>
+    <div class="testi-card">
+      <p>Most sales people disappear after the cheque clears. Luke followed up weeks after installation to make sure everything was running well. That kind of service is rare in Kenya.</p>
+      <div class="testi-author">Facilities Manager <span>— Mombasa Hotel</span></div>
+    </div>
+    <div class="testi-card">
+      <p>We reached out to three suppliers. Luke was the only one who came to our site and gave us a clear recommendation backed by real technical knowledge. Easy decision in the end.</p>
+      <div class="testi-author">Operations Manager <span>— Nairobi Industrial Client</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT / LEAD FORM -->
+<section id="contact" style="padding: 90px 5vw;">
+  <div class="contact-wrapper">
+    <div class="contact-info">
+      <p class="section-label" style="color:var(--copper-light);">Get In Touch</p>
+      <h2 class="section-title" style="color:#fff;">Let's Talk About<br><em>Your Requirements</em></h2>
+      <p class="section-body">Whether you need a specific machine, want a site consultation, or are looking for a long-term machinery supply partner — I'm ready to help. Fill in the form and I'll respond within 2 hours during business hours.</p>
+      <div class="contact-detail">
+        <div class="icon">📞</div>
+        <div>
+          <strong style="color:#fff; display:block;">Call / WhatsApp</strong>
+          <a href="tel:+254711378910">+254 711 378 910</a>
+        </div>
+      </div>
+      <div class="contact-detail">
+        <div class="icon">✉️</div>
+        <div>
+          <strong style="color:#fff; display:block;">Email</strong>
+          <a href="mailto:advancedpointltd@hotmail.com">advancedpointltd@hotmail.com</a>
+        </div>
+      </div>
+      <div class="contact-detail">
+        <div class="icon">📍</div>
+        <div>
+          <strong style="color:#fff; display:block;">Location</strong>
+          <span>Nairobi, Kenya (Nationwide delivery)</span>
+        </div>
+      </div>
+      <div class="contact-detail">
+        <div class="icon">🕐</div>
+        <div>
+          <strong style="color:#fff; display:block;">Business Hours</strong>
+          <span>Mon–Sat, 8:00 AM – 7:00 PM</span>
+        </div>
+      </div>
+    </div>
+    <div class="lead-form" id="leadFormWrapper">
+      <h3>Request a Quote</h3>
+      <p class="sub">Tell me what you need — I'll get back to you within 2 hours.</p>
+      <form id="leadForm" onsubmit="submitForm(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fname">First Name *</label>
+            <input type="text" id="fname" required placeholder="James">
+          </div>
+          <div class="form-group">
+            <label for="lname">Last Name *</label>
+            <input type="text" id="lname" required placeholder="Kariuki">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone / WhatsApp *</label>
+          <input type="tel" id="phone" required placeholder="+254 700 000 000">
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="james@company.co.ke">
+        </div>
+        <div class="form-group">
+          <label for="category">Machine Category *</label>
+          <select id="category" required>
+            <option value="" disabled selected>Select category...</option>
+            <option>Power Generators</option>
+            <option>Cleaning Machines (Floor Scrubbers, Sweepers)</option>
+            <option>Construction Machines</option>
+            <option>Power Tools & Equipment</option>
+            <option>Garage Equipment</option>
+            <option>Agricultural Machines</option>
+            <option>Not Sure — Need Advice</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Tell me more about your requirement</label>
+          <textarea id="message" placeholder="E.g. I need a 15KVA silent generator for a school in Karen..."></textarea>
+        </div>
+        <button type="submit" class="form-submit">Send My Request →</button>
+        <p class="form-note">🔒 Your details are never shared. No spam, ever.</p>
+      </form>
+      <div class="form-success" id="formSuccess">
+        <div class="check">✅</div>
+        <h4>Request Received!</h4>
+        <p>Thanks! I'll call or WhatsApp you within 2 hours. In the meantime, feel free to message me directly.</p>
+        <a href="https://wa.me/254711378910" target="_blank" style="display:inline-block;margin-top:16px;background:var(--copper);color:#fff;padding:12px 24px;border-radius:6px;text-decoration:none;font-weight:700;">Open WhatsApp →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div>© 2026 Luke Muga · Industrial Machinery Sales, Nairobi Kenya</div>
+  <div>
+    <a href="tel:+254711378910">+254 711 378 910</a> &nbsp;·&nbsp;
+    <a href="https://wa.me/254711378910" target="_blank">WhatsApp</a> &nbsp;·&nbsp;
+    <a href="https://advancedpointltd.com" target="_blank">advancedpointltd.com</a>
+  </div>
+</footer>
+
+<!-- FLOATING WHATSAPP BUTTON -->
+<a class="wa-float" href="https://wa.me/254711378910?text=Hi%20Luke%2C%20I%20need%20industrial%20machinery" target="_blank" title="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+<!-- SCROLL REVEAL -->
+<script>
+function submitForm(e) {
+  e.preventDefault();
+  document.getElementById('leadForm').style.display = 'none';
+  document.getElementById('formSuccess').style.display = 'block';
+  // In production, replace with a Formspree / EmailJS / WhatsApp redirect
+}
+
+// Simple scroll-reveal
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(el => {
+    if (el.isIntersecting) {
+      el.target.style.opacity = '1';
+      el.target.style.transform = 'translateY(0)';
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.product-card, .why-card, .testi-card, .about-card').forEach(el => {
+  el.style.opacity = '0';
+  el.style.transform = 'translateY(24px)';
+  el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+  observer.observe(el);
+});
+</script>
+
+</body>
+</html>
