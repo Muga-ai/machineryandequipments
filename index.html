@@ -3,796 +3,1034 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Luke Muga | Industrial Machinery Sales — Nairobi, Kenya</title>
-<meta name="description" content="Need a generator, cleaning machine, construction equipment or power tools in Kenya? Talk to Luke Muga — industrial machinery sales expert with hands-on technical experience across Nairobi and Mombasa.">
-<meta name="keywords" content="generator Kenya, cleaning machines Nairobi, construction equipment Kenya, power tools Nairobi, garage equipment, industrial machinery Kenya">
-
-<!-- Google Fonts -->
+<title>Luke Muga | Industrial Machinery Kenya — Generators, Cleaning Machines, Construction Equipment</title>
+<meta name="description" content="Buy generators, floor scrubbers, construction equipment, garage tools and agricultural machines in Kenya. Expert advice, free installation, 1-year warranty. Nairobi & Mombasa delivery.">
+<meta name="keywords" content="generator Kenya, floor scrubber Nairobi, concrete mixer Kenya, garage equipment Nairobi, agricultural machinery Kenya, power tools Kenya">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --navy: #0B1F3A;
-    --navy-mid: #162E50;
-    --steel: #1A5276;
-    --copper: #C0762A;
-    --copper-light: #E8943A;
-    --cream: #F8F4EE;
-    --off-white: #FDFCFA;
-    --gray: #6B7280;
-    --light-border: #E5DDD4;
-    --text: #1C1C1C;
-  }
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+:root{
+  --navy:#060F1E;--navy2:#0D2137;--steel:#163050;
+  --copper:#C87533;--copper2:#E8943A;--copper3:#FEF0E0;
+  --cream:#F9F5EF;--offwhite:#FDFCFA;--border:#E8E0D5;
+  --gray:#6B7280;--text:#1A1A1A;--white:#FFF;
+  --green:#1A6B3C;--green2:#D4EDDA;
+  --radius:10px;--shadow:0 4px 24px rgba(6,15,30,.10);--shadow-lg:0 12px 48px rgba(6,15,30,.16);
+}
+body{font-family:'Instrument Sans',sans-serif;background:var(--offwhite);color:var(--text);overflow-x:hidden}
+img{display:block;max-width:100%}
+a{text-decoration:none;color:inherit}
+::-webkit-scrollbar{width:5px}
+::-webkit-scrollbar-track{background:var(--navy)}
+::-webkit-scrollbar-thumb{background:var(--copper);border-radius:3px}
 
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+/* NAV */
+nav{position:fixed;top:0;width:100%;z-index:200;background:rgba(6,15,30,.97);backdrop-filter:blur(12px);display:flex;align-items:center;justify-content:space-between;padding:0 5vw;height:62px;border-bottom:1px solid rgba(255,255,255,.06)}
+.nav-logo{font-family:'Syne',sans-serif;font-weight:800;font-size:1.1rem;color:#fff}
+.nav-logo span{color:var(--copper2)}
+.nav-links{display:flex;gap:2rem;list-style:none}
+.nav-links a{color:rgba(255,255,255,.65);font-size:.82rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;transition:color .2s}
+.nav-links a:hover{color:var(--copper2)}
+.nav-cta{background:var(--copper)!important;color:#fff!important;padding:7px 18px;border-radius:5px}
+.nav-cta:hover{background:var(--copper2)!important}
+.hamburger{display:none;cursor:pointer;flex-direction:column;gap:5px;background:none;border:none;padding:4px}
+.hamburger span{display:block;width:22px;height:2px;background:#fff;transition:.3s}
 
-  html { scroll-behavior: smooth; }
+/* HERO */
+#hero{min-height:100vh;background:var(--navy);display:flex;align-items:center;padding:100px 5vw 60px;position:relative;overflow:hidden}
+.hero-grid{position:absolute;inset:0;z-index:0;background-image:linear-gradient(rgba(200,117,51,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(200,117,51,.05) 1px,transparent 1px);background-size:52px 52px}
+.hero-glow{position:absolute;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(200,117,51,.12) 0%,transparent 65%);right:-150px;top:50%;transform:translateY(-50%);z-index:0}
+.hero-content{position:relative;z-index:1;max-width:740px}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(200,117,51,.12);border:1px solid rgba(200,117,51,.35);color:var(--copper2);font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:6px 14px;border-radius:20px;margin-bottom:26px;animation:fadeUp .6s ease both}
+.hero-badge::before{content:'●';font-size:.55rem;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(2.4rem,5vw,4.2rem);color:#fff;line-height:1.05;margin-bottom:10px;animation:fadeUp .6s .1s ease both}
+h1 em{color:var(--copper2);font-style:normal}
+.hero-sub{font-size:clamp(1rem,1.8vw,1.2rem);color:rgba(255,255,255,.55);line-height:1.7;margin-bottom:36px;animation:fadeUp .6s .2s ease both}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;animation:fadeUp .6s .3s ease both}
+.btn-primary{background:var(--copper);color:#fff;padding:13px 28px;border-radius:6px;font-size:.95rem;font-weight:600;transition:.2s;display:inline-block}
+.btn-primary:hover{background:var(--copper2);transform:translateY(-2px)}
+.btn-secondary{background:transparent;color:rgba(255,255,255,.8);padding:13px 28px;border-radius:6px;border:1px solid rgba(255,255,255,.2);font-size:.95rem;font-weight:500;transition:.2s;display:inline-block}
+.btn-secondary:hover{border-color:var(--copper2);color:var(--copper2);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:36px;flex-wrap:wrap;margin-top:54px;padding-top:36px;border-top:1px solid rgba(255,255,255,.08);animation:fadeUp .6s .4s ease both}
+.stat-num{font-family:'Syne',sans-serif;font-weight:800;font-size:2.1rem;color:var(--copper2);line-height:1}
+.stat-lbl{font-size:.75rem;color:rgba(255,255,255,.4);margin-top:4px;text-transform:uppercase;letter-spacing:.07em}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
 
-  body {
-    font-family: 'DM Sans', sans-serif;
-    background: var(--off-white);
-    color: var(--text);
-    overflow-x: hidden;
-  }
+/* SECTIONS */
+section{padding:88px 5vw}
+.sec-label{font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--copper);margin-bottom:10px}
+.sec-title{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.7rem,3.5vw,2.6rem);color:var(--navy);line-height:1.15;margin-bottom:14px}
+.sec-title em{color:var(--copper);font-style:normal}
+.sec-body{font-size:1.02rem;color:var(--gray);line-height:1.75;max-width:580px}
 
-  /* ── NAVBAR ── */
-  nav {
-    position: fixed; top: 0; width: 100%; z-index: 100;
-    background: rgba(11,31,58,0.96);
-    backdrop-filter: blur(10px);
-    display: flex; align-items: center; justify-content: space-between;
-    padding: 0 5vw;
-    height: 64px;
-    border-bottom: 1px solid rgba(255,255,255,0.07);
-  }
-  .nav-logo {
-    font-family: 'DM Serif Display', serif;
-    font-size: 1.1rem;
-    color: #fff;
-    letter-spacing: 0.01em;
-  }
-  .nav-logo span { color: var(--copper-light); }
-  .nav-links { display: flex; gap: 2rem; list-style: none; }
-  .nav-links a {
-    color: rgba(255,255,255,0.75);
-    text-decoration: none;
-    font-size: 0.88rem;
-    font-weight: 500;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    transition: color 0.2s;
-  }
-  .nav-links a:hover { color: var(--copper-light); }
-  .nav-cta {
-    background: var(--copper);
-    color: #fff !important;
-    padding: 8px 20px;
-    border-radius: 4px;
-    font-weight: 600 !important;
-    transition: background 0.2s !important;
-  }
-  .nav-cta:hover { background: var(--copper-light) !important; color: #fff !important; }
+/* ABOUT */
+#about{background:var(--cream)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;max-width:1140px;margin:0 auto}
+.about-card{background:var(--navy);border-radius:14px;padding:44px 40px;position:relative;overflow:hidden}
+.about-card::before{content:'';position:absolute;top:-40px;right:-40px;width:140px;height:140px;border-radius:50%;background:rgba(200,117,51,.1)}
+.about-card-title{font-family:'Syne',sans-serif;font-weight:800;font-size:1.55rem;color:#fff;margin-bottom:18px}
+.about-card-title span{color:var(--copper2)}
+.about-card p{color:rgba(255,255,255,.6);line-height:1.75;font-size:.95rem;margin-bottom:14px}
+.about-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tag{background:rgba(200,117,51,.12);border:1px solid rgba(200,117,51,.28);color:var(--copper2);font-size:.73rem;font-weight:700;padding:4px 12px;border-radius:20px}
 
-  /* hamburger */
-  .hamburger { display: none; cursor: pointer; flex-direction: column; gap: 5px; }
-  .hamburger span { display: block; width: 24px; height: 2px; background: #fff; transition: all 0.3s; }
+/* CATALOGUE */
+#catalogue{background:#fff}
+.cat-header{max-width:1140px;margin:0 auto 36px}
+.filter-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:28px}
+.filter-btn{background:var(--cream);border:1.5px solid var(--border);color:var(--gray);font-family:'Instrument Sans',sans-serif;font-size:.82rem;font-weight:600;padding:8px 18px;border-radius:30px;cursor:pointer;transition:.2s;letter-spacing:.02em}
+.filter-btn:hover{border-color:var(--copper);color:var(--copper)}
+.filter-btn.active{background:var(--navy);border-color:var(--navy);color:#fff}
+.search-wrap{max-width:1140px;margin:0 auto 20px;display:flex;gap:10px}
+.search-input{flex:1;padding:11px 18px;border:1.5px solid var(--border);border-radius:8px;font-family:'Instrument Sans',sans-serif;font-size:.93rem;color:var(--text);background:#fff;transition:border-color .2s}
+.search-input:focus{outline:none;border-color:var(--copper);box-shadow:0 0 0 3px rgba(200,117,51,.1)}
+.search-btn{background:var(--navy);color:#fff;border:none;border-radius:8px;padding:11px 22px;font-family:'Instrument Sans',sans-serif;font-weight:600;font-size:.9rem;cursor:pointer;transition:.2s}
+.search-btn:hover{background:var(--copper)}
+.no-results{display:none;text-align:center;padding:40px;color:var(--gray);font-size:1rem}
+.no-results.show{display:block}
+.cat-section{max-width:1140px;margin:0 auto 56px}
+.cat-section.hidden{display:none}
+.cat-section-header{display:flex;align-items:center;gap:14px;margin-bottom:26px;padding-bottom:16px;border-bottom:2px solid var(--border)}
+.cat-icon-big{width:52px;height:52px;border-radius:12px;background:var(--cream);border:1.5px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:1.6rem;flex-shrink:0}
+.cat-section-title{font-family:'Syne',sans-serif;font-weight:800;font-size:1.45rem;color:var(--navy)}
+.cat-section-desc{font-size:.88rem;color:var(--gray);margin-top:2px}
 
-  /* ── HERO ── */
-  #hero {
-    min-height: 100vh;
-    background: var(--navy);
-    display: flex;
-    align-items: center;
-    position: relative;
-    overflow: hidden;
-    padding: 100px 5vw 60px;
-  }
+/* PRODUCT CARDS */
+.product-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:22px}
+.product-card{background:var(--offwhite);border:1.5px solid var(--border);border-radius:var(--radius);overflow:hidden;transition:.25s;display:flex;flex-direction:column}
+.product-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:var(--copper)}
+.product-card.hidden{display:none}
+.prod-img-wrap{position:relative;height:200px;overflow:hidden;background:var(--cream);border-bottom:1px solid var(--border)}
+.prod-img-wrap img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.product-card:hover .prod-img-wrap img{transform:scale(1.06)}
+.prod-badge{position:absolute;top:10px;left:10px;background:var(--navy);color:#fff;font-size:.67rem;font-weight:700;padding:3px 10px;border-radius:20px;letter-spacing:.06em;text-transform:uppercase}
+.prod-badge.hot{background:var(--copper)}
+.prod-badge.new-{background:var(--green)}
+.prod-badge.sale{background:#C0392B}
+.prod-wa{position:absolute;bottom:10px;right:10px;background:rgba(6,15,30,.85);backdrop-filter:blur(6px);color:#fff;font-size:.72rem;font-weight:600;padding:5px 12px;border-radius:20px;opacity:0;transition:opacity .2s;border:1px solid rgba(255,255,255,.15)}
+.product-card:hover .prod-wa{opacity:1}
+.prod-body{padding:18px;flex:1;display:flex;flex-direction:column}
+.prod-name{font-family:'Syne',sans-serif;font-weight:700;font-size:1rem;color:var(--navy);margin-bottom:6px;line-height:1.3}
+.prod-desc{font-size:.84rem;color:var(--gray);line-height:1.6;margin-bottom:12px;flex:1}
+.prod-specs{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:14px}
+.spec{background:var(--cream);border:1px solid var(--border);color:var(--text);font-size:.71rem;font-weight:500;padding:3px 10px;border-radius:20px}
+.prod-price-row{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:12px;border-top:1px solid var(--border)}
+.prod-price{font-family:'Syne',sans-serif;font-weight:800;font-size:1.15rem;color:var(--navy)}
+.ksh{font-size:.75rem;font-weight:600;color:var(--gray);margin-right:2px}
+.prod-cta{background:var(--navy);color:#fff;font-size:.78rem;font-weight:700;padding:7px 14px;border-radius:6px;white-space:nowrap;transition:.2s;border:none;cursor:pointer;font-family:'Instrument Sans',sans-serif}
+.prod-cta:hover{background:var(--copper)}
+.prod-avail{font-size:.71rem;font-weight:600;margin-top:8px;display:flex;align-items:center;gap:5px}
+.prod-avail.in{color:var(--green)}
+.prod-avail.order{color:var(--copper)}
+.prod-avail::before{content:'●';font-size:.5rem}
 
-  .hero-bg-grid {
-    position: absolute; inset: 0; z-index: 0;
-    background-image:
-      linear-gradient(rgba(192,118,42,0.06) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(192,118,42,0.06) 1px, transparent 1px);
-    background-size: 60px 60px;
-  }
+/* WHY */
+#why{background:var(--navy)}
+#why .sec-title{color:#fff}
+#why .sec-body{color:rgba(255,255,255,.55)}
+.why-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px;max-width:1140px;margin:44px auto 0}
+.why-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius);padding:28px 24px;transition:.25s}
+.why-card:hover{background:rgba(200,117,51,.08);border-color:rgba(200,117,51,.3)}
+.why-num{font-family:'Syne',sans-serif;font-weight:800;font-size:2.2rem;color:rgba(200,117,51,.2);line-height:1;margin-bottom:10px}
+.why-card h3{font-size:.98rem;font-weight:700;color:#fff;margin-bottom:7px}
+.why-card p{font-size:.85rem;color:rgba(255,255,255,.5);line-height:1.65}
 
-  .hero-bg-circle {
-    position: absolute;
-    width: 600px; height: 600px;
-    border-radius: 50%;
-    background: radial-gradient(circle, rgba(26,82,118,0.35) 0%, transparent 70%);
-    right: -100px; top: 50%; transform: translateY(-50%);
-    z-index: 0;
-  }
+/* TESTIMONIALS */
+#testimonials{background:var(--cream)}
+.testi-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:22px;max-width:1140px;margin:44px auto 0}
+.testi-card{background:#fff;border:1.5px solid var(--border);border-radius:var(--radius);padding:30px 26px;position:relative}
+.testi-card::before{content:'\201C';position:absolute;top:14px;left:20px;font-family:'Syne',sans-serif;font-size:3.8rem;color:var(--border);line-height:1}
+.testi-card p{font-size:.93rem;color:#333;line-height:1.75;padding-top:18px}
+.testi-author{margin-top:18px;font-size:.82rem;font-weight:700;color:var(--navy)}
+.testi-author span{font-weight:400;color:var(--gray)}
 
-  .hero-content {
-    position: relative; z-index: 1;
-    max-width: 700px;
-  }
+/* CONTACT */
+#contact{background:linear-gradient(135deg,var(--navy2),var(--navy))}
+.contact-wrap{max-width:1140px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.contact-info .sec-title{color:#fff}
+.contact-info .sec-body{color:rgba(255,255,255,.5)}
+.c-detail{display:flex;align-items:flex-start;gap:14px;margin-top:24px;color:rgba(255,255,255,.65);font-size:.93rem}
+.c-detail .icon{width:38px;height:38px;background:rgba(200,117,51,.18);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0}
+.c-detail a{color:var(--copper2)}
+.lead-form{background:#fff;border-radius:14px;padding:40px 36px;box-shadow:0 20px 60px rgba(0,0,0,.25)}
+.lead-form h3{font-family:'Syne',sans-serif;font-weight:800;font-size:1.45rem;color:var(--navy);margin-bottom:5px}
+.lead-form .sub{font-size:.85rem;color:var(--gray);margin-bottom:24px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+.form-group{display:flex;flex-direction:column;gap:5px;margin-bottom:14px}
+label{font-size:.78rem;font-weight:700;color:var(--navy);letter-spacing:.03em}
+input,select,textarea{border:1.5px solid #e0e0e0;border-radius:6px;padding:10px 13px;font-size:.9rem;font-family:'Instrument Sans',sans-serif;color:var(--text);background:#fff;transition:.2s;width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--copper);box-shadow:0 0 0 3px rgba(200,117,51,.1)}
+textarea{resize:vertical;min-height:90px}
+.form-submit{width:100%;background:var(--copper);color:#fff;border:none;padding:14px;border-radius:6px;font-size:.95rem;font-weight:700;cursor:pointer;transition:.2s;font-family:'Instrument Sans',sans-serif}
+.form-submit:hover{background:var(--copper2);transform:translateY(-2px)}
+.form-note{font-size:.74rem;color:var(--gray);margin-top:9px;text-align:center}
+.form-success{display:none;text-align:center;padding:36px 16px}
+.form-success .check{font-size:2.8rem;margin-bottom:14px}
+.form-success h4{font-size:1.15rem;font-weight:700;color:var(--navy);margin-bottom:7px}
 
-  .hero-badge {
-    display: inline-flex; align-items: center; gap: 8px;
-    background: rgba(192,118,42,0.15);
-    border: 1px solid rgba(192,118,42,0.4);
-    color: var(--copper-light);
-    font-size: 0.8rem; font-weight: 600;
-    letter-spacing: 0.1em; text-transform: uppercase;
-    padding: 6px 14px; border-radius: 20px;
-    margin-bottom: 28px;
-    animation: fadeUp 0.6s ease forwards;
-  }
+/* WA FLOAT */
+.wa-float{position:fixed;bottom:26px;right:26px;width:56px;height:56px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,.5);z-index:99;transition:.2s}
+.wa-float:hover{transform:scale(1.12)}
+.wa-float svg{width:28px;height:28px;fill:#fff}
 
-  .hero-badge::before { content: '●'; font-size: 0.6rem; animation: pulse 2s infinite; }
+/* FOOTER */
+footer{background:#040B15;color:rgba(255,255,255,.4);padding:32px 5vw;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;font-size:.8rem}
+footer a{color:var(--copper2)}
 
-  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.3} }
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .5s ease,transform .5s ease}
+.reveal.in{opacity:1;transform:none}
 
-  h1 {
-    font-family: 'DM Serif Display', serif;
-    font-size: clamp(2.4rem, 5vw, 4rem);
-    color: #fff;
-    line-height: 1.1;
-    margin-bottom: 12px;
-    animation: fadeUp 0.6s 0.1s ease both;
-  }
-  h1 em { color: var(--copper-light); font-style: normal; }
-
-  .hero-sub {
-    font-size: clamp(1rem, 2vw, 1.25rem);
-    color: rgba(255,255,255,0.6);
-    line-height: 1.6;
-    margin-bottom: 40px;
-    animation: fadeUp 0.6s 0.2s ease both;
-  }
-
-  .hero-actions {
-    display: flex; gap: 14px; flex-wrap: wrap;
-    animation: fadeUp 0.6s 0.3s ease both;
-  }
-
-  .btn-primary {
-    background: var(--copper);
-    color: #fff;
-    padding: 14px 30px;
-    border-radius: 5px;
-    font-size: 0.95rem;
-    font-weight: 600;
-    text-decoration: none;
-    transition: background 0.2s, transform 0.15s;
-    display: inline-block;
-  }
-  .btn-primary:hover { background: var(--copper-light); transform: translateY(-2px); }
-
-  .btn-secondary {
-    background: transparent;
-    color: rgba(255,255,255,0.8);
-    padding: 14px 30px;
-    border-radius: 5px;
-    border: 1px solid rgba(255,255,255,0.25);
-    font-size: 0.95rem;
-    font-weight: 500;
-    text-decoration: none;
-    transition: border-color 0.2s, color 0.2s, transform 0.15s;
-    display: inline-block;
-  }
-  .btn-secondary:hover { border-color: var(--copper-light); color: var(--copper-light); transform: translateY(-2px); }
-
-  .hero-stats {
-    display: flex; gap: 40px; flex-wrap: wrap;
-    margin-top: 60px; padding-top: 40px;
-    border-top: 1px solid rgba(255,255,255,0.1);
-    animation: fadeUp 0.6s 0.4s ease both;
-  }
-  .stat-item { display: flex; flex-direction: column; }
-  .stat-num {
-    font-family: 'DM Serif Display', serif;
-    font-size: 2rem; color: var(--copper-light); line-height: 1;
-  }
-  .stat-label { font-size: 0.82rem; color: rgba(255,255,255,0.5); margin-top: 4px; text-transform: uppercase; letter-spacing: 0.06em; }
-
-  @keyframes fadeUp {
-    from { opacity: 0; transform: translateY(20px); }
-    to   { opacity: 1; transform: translateY(0); }
-  }
-
-  /* ── SECTION SHARED ── */
-  section { padding: 90px 5vw; }
-  .section-label {
-    font-size: 0.78rem; font-weight: 700; letter-spacing: 0.16em;
-    text-transform: uppercase; color: var(--copper);
-    margin-bottom: 12px;
-  }
-  .section-title {
-    font-family: 'DM Serif Display', serif;
-    font-size: clamp(1.8rem, 3.5vw, 2.6rem);
-    color: var(--navy);
-    line-height: 1.2;
-    margin-bottom: 16px;
-  }
-  .section-title em { color: var(--copper); font-style: normal; }
-  .section-body {
-    font-size: 1.05rem; color: var(--gray);
-    line-height: 1.75; max-width: 600px;
-  }
-
-  /* ── ABOUT ── */
-  #about { background: var(--cream); }
-  .about-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 60px;
-    align-items: center;
-    max-width: 1100px; margin: 0 auto;
-  }
-  .about-card {
-    background: var(--navy);
-    border-radius: 12px;
-    padding: 48px 44px;
-    position: relative;
-    overflow: hidden;
-  }
-  .about-card::before {
-    content: '';
-    position: absolute;
-    top: -30px; right: -30px;
-    width: 120px; height: 120px;
-    border-radius: 50%;
-    background: rgba(192,118,42,0.15);
-  }
-  .about-card-title {
-    font-family: 'DM Serif Display', serif;
-    font-size: 1.6rem; color: #fff;
-    margin-bottom: 20px;
-  }
-  .about-card-title span { color: var(--copper-light); }
-  .about-card p { color: rgba(255,255,255,0.65); line-height: 1.7; font-size: 0.97rem; margin-bottom: 16px; }
-  .about-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
-  .tag {
-    background: rgba(192,118,42,0.15);
-    border: 1px solid rgba(192,118,42,0.3);
-    color: var(--copper-light);
-    font-size: 0.78rem; font-weight: 600;
-    padding: 4px 12px; border-radius: 20px;
-  }
-
-  /* ── PRODUCTS / CATEGORIES ── */
-  #products { background: #fff; }
-  .products-intro { max-width: 1100px; margin: 0 auto 50px; }
-  .products-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-    gap: 24px;
-    max-width: 1100px; margin: 0 auto;
-  }
-  .product-card {
-    background: var(--off-white);
-    border: 1px solid var(--light-border);
-    border-radius: 10px;
-    padding: 32px 28px;
-    transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
-    cursor: default;
-  }
-  .product-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 12px 40px rgba(11,31,58,0.1);
-    border-color: var(--copper);
-  }
-  .product-icon {
-    font-size: 2rem; margin-bottom: 16px;
-    width: 56px; height: 56px;
-    display: flex; align-items: center; justify-content: center;
-    background: var(--cream);
-    border-radius: 10px;
-    border: 1px solid var(--light-border);
-  }
-  .product-card h3 { font-size: 1.05rem; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
-  .product-card p { font-size: 0.9rem; color: var(--gray); line-height: 1.6; }
-  .product-examples {
-    margin-top: 14px;
-    font-size: 0.8rem;
-    color: var(--copper);
-    font-weight: 600;
-  }
-
-  /* ── WHY WORK WITH ME ── */
-  #why { background: var(--navy); }
-  #why .section-title { color: #fff; }
-  #why .section-body { color: rgba(255,255,255,0.6); }
-  .why-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-    gap: 24px;
-    max-width: 1100px; margin: 48px auto 0;
-  }
-  .why-card {
-    background: rgba(255,255,255,0.05);
-    border: 1px solid rgba(255,255,255,0.1);
-    border-radius: 10px;
-    padding: 30px 26px;
-    transition: background 0.25s, border-color 0.25s;
-  }
-  .why-card:hover {
-    background: rgba(192,118,42,0.1);
-    border-color: rgba(192,118,42,0.35);
-  }
-  .why-num {
-    font-family: 'DM Serif Display', serif;
-    font-size: 2.4rem; color: rgba(192,118,42,0.25);
-    line-height: 1; margin-bottom: 12px;
-  }
-  .why-card h3 { font-size: 1rem; font-weight: 700; color: #fff; margin-bottom: 8px; }
-  .why-card p { font-size: 0.88rem; color: rgba(255,255,255,0.55); line-height: 1.6; }
-
-  /* ── TESTIMONIALS ── */
-  #testimonials { background: var(--cream); }
-  .testi-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-    gap: 24px;
-    max-width: 1100px; margin: 48px auto 0;
-  }
-  .testi-card {
-    background: #fff;
-    border: 1px solid var(--light-border);
-    border-radius: 10px;
-    padding: 32px 28px;
-    position: relative;
-  }
-  .testi-card::before {
-    content: '"';
-    position: absolute; top: 16px; left: 22px;
-    font-family: 'DM Serif Display', serif;
-    font-size: 4rem; color: var(--light-border);
-    line-height: 1;
-  }
-  .testi-card p { font-size: 0.95rem; color: #333; line-height: 1.7; padding-top: 20px; }
-  .testi-author {
-    margin-top: 20px;
-    font-size: 0.85rem;
-    font-weight: 700;
-    color: var(--navy);
-  }
-  .testi-author span { font-weight: 400; color: var(--gray); }
-
-  /* ── LEAD FORM ── */
-  #contact {
-    background: linear-gradient(135deg, var(--navy-mid) 0%, var(--navy) 100%);
-    padding: 90px 5vw;
-  }
-  .contact-wrapper {
-    max-width: 1100px; margin: 0 auto;
-    display: grid; grid-template-columns: 1fr 1fr; gap: 60px;
-    align-items: start;
-  }
-  .contact-info .section-title { color: #fff; }
-  .contact-info .section-body { color: rgba(255,255,255,0.55); }
-  .contact-detail {
-    display: flex; align-items: flex-start; gap: 14px;
-    margin-top: 28px; color: rgba(255,255,255,0.7);
-    font-size: 0.95rem;
-  }
-  .contact-detail .icon {
-    width: 40px; height: 40px;
-    background: rgba(192,118,42,0.2);
-    border-radius: 8px;
-    display: flex; align-items: center; justify-content: center;
-    font-size: 1.1rem; flex-shrink: 0;
-  }
-  .contact-detail a { color: var(--copper-light); text-decoration: none; }
-  .contact-detail a:hover { text-decoration: underline; }
-
-  .lead-form {
-    background: #fff;
-    border-radius: 12px;
-    padding: 44px 40px;
-    box-shadow: 0 20px 60px rgba(0,0,0,0.25);
-  }
-  .lead-form h3 {
-    font-family: 'DM Serif Display', serif;
-    font-size: 1.5rem; color: var(--navy);
-    margin-bottom: 6px;
-  }
-  .lead-form .sub { font-size: 0.88rem; color: var(--gray); margin-bottom: 28px; }
-  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
-  .form-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
-  label { font-size: 0.82rem; font-weight: 600; color: var(--navy); letter-spacing: 0.03em; }
-  input, select, textarea {
-    border: 1.5px solid #e0e0e0;
-    border-radius: 6px;
-    padding: 11px 14px;
-    font-size: 0.93rem;
-    font-family: 'DM Sans', sans-serif;
-    color: var(--text);
-    background: #fff;
-    transition: border-color 0.2s;
-    width: 100%;
-  }
-  input:focus, select:focus, textarea:focus {
-    outline: none;
-    border-color: var(--copper);
-    box-shadow: 0 0 0 3px rgba(192,118,42,0.1);
-  }
-  textarea { resize: vertical; min-height: 100px; }
-  .form-submit {
-    width: 100%;
-    background: var(--copper);
-    color: #fff;
-    border: none;
-    padding: 15px;
-    border-radius: 6px;
-    font-size: 1rem;
-    font-weight: 700;
-    cursor: pointer;
-    transition: background 0.2s, transform 0.15s;
-    letter-spacing: 0.02em;
-    font-family: 'DM Sans', sans-serif;
-  }
-  .form-submit:hover { background: var(--copper-light); transform: translateY(-2px); }
-  .form-note { font-size: 0.78rem; color: var(--gray); margin-top: 10px; text-align: center; }
-
-  /* success message */
-  .form-success {
-    display: none;
-    text-align: center;
-    padding: 40px 20px;
-  }
-  .form-success .check { font-size: 3rem; margin-bottom: 16px; }
-  .form-success h4 { font-size: 1.2rem; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
-  .form-success p { color: var(--gray); font-size: 0.93rem; }
-
-  /* ── FLOATING WHATSAPP ── */
-  .wa-float {
-    position: fixed;
-    bottom: 28px; right: 28px;
-    width: 58px; height: 58px;
-    background: #25D366;
-    border-radius: 50%;
-    display: flex; align-items: center; justify-content: center;
-    box-shadow: 0 4px 20px rgba(37,211,102,0.5);
-    text-decoration: none;
-    z-index: 99;
-    transition: transform 0.2s;
-  }
-  .wa-float:hover { transform: scale(1.1); }
-  .wa-float svg { width: 30px; height: 30px; fill: #fff; }
-
-  /* ── FOOTER ── */
-  footer {
-    background: #07141F;
-    color: rgba(255,255,255,0.45);
-    padding: 36px 5vw;
-    display: flex; justify-content: space-between; align-items: center;
-    flex-wrap: wrap; gap: 12px;
-    font-size: 0.83rem;
-  }
-  footer a { color: var(--copper-light); text-decoration: none; }
-  footer a:hover { text-decoration: underline; }
-
-  /* ── RESPONSIVE ── */
-  @media (max-width: 768px) {
-    .nav-links { display: none; flex-direction: column; position: absolute; top: 64px; left: 0; right: 0; background: var(--navy); padding: 20px 5vw; gap: 16px; }
-    .nav-links.open { display: flex; }
-    .hamburger { display: flex; }
-    .about-grid, .contact-wrapper { grid-template-columns: 1fr; }
-    .form-row { grid-template-columns: 1fr; }
-    .lead-form { padding: 32px 24px; }
-  }
+/* RESPONSIVE */
+@media(max-width:900px){.about-grid,.contact-wrap{grid-template-columns:1fr}.form-row{grid-template-columns:1fr}}
+@media(max-width:700px){
+  .nav-links{display:none;flex-direction:column;position:absolute;top:62px;left:0;right:0;background:var(--navy);padding:20px 5vw;gap:16px}
+  .nav-links.open{display:flex}
+  .hamburger{display:flex}
+  .lead-form{padding:28px 20px}
+}
 </style>
 </head>
 <body>
 
-<!-- NAVBAR -->
 <nav>
   <div class="nav-logo">Luke <span>Muga</span></div>
   <ul class="nav-links" id="navLinks">
     <li><a href="#about">About</a></li>
-    <li><a href="#products">Products</a></li>
+    <li><a href="#catalogue">Products</a></li>
     <li><a href="#why">Why Me</a></li>
     <li><a href="#contact" class="nav-cta">Get a Quote</a></li>
   </ul>
-  <div class="hamburger" id="hamburger" onclick="document.getElementById('navLinks').classList.toggle('open')">
+  <button class="hamburger" id="hamburger" aria-label="Menu">
     <span></span><span></span><span></span>
-  </div>
+  </button>
 </nav>
 
-<!-- HERO -->
 <section id="hero">
-  <div class="hero-bg-grid"></div>
-  <div class="hero-bg-circle"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
   <div class="hero-content">
-    <div class="hero-badge">Available Now — Nairobi & Mombasa</div>
-    <h1>Industrial Machinery<br>You Can Trust — <em>Delivered & Installed</em></h1>
-    <p class="hero-sub">Generators, cleaning machines, construction equipment, power tools and garage machinery — sourced, supplied and serviced across Kenya. Talk to someone who actually knows how these machines work.</p>
+    <div class="hero-badge">🇰🇪 Nairobi &amp; Mombasa — Free Delivery + Installation</div>
+    <h1>Industrial Machinery<br>You Can Trust —<br><em>Delivered &amp; Installed</em></h1>
+    <p class="hero-sub">Generators, cleaning machines, construction equipment, power tools and garage machinery. Real prices. Real specs. Talk to someone who actually knows how these machines work.</p>
     <div class="hero-actions">
-      <a href="#contact" class="btn-primary">Request a Quote →</a>
-      <a href="https://wa.me/254711378910?text=Hi%20Luke%2C%20I%20need%20industrial%20machinery" target="_blank" class="btn-secondary">💬 WhatsApp Me</a>
+      <a href="#catalogue" class="btn-primary">Browse All Products →</a>
+      <a href="https://wa.me/254711378910?text=Hi%20Luke%2C%20I%20need%20industrial%20machinery" target="_blank" class="btn-secondary">💬 WhatsApp for a Quote</a>
     </div>
     <div class="hero-stats">
-      <div class="stat-item">
-        <span class="stat-num">5+</span>
-        <span class="stat-label">Years Experience</span>
-      </div>
-      <div class="stat-item">
-        <span class="stat-num">3</span>
-        <span class="stat-label">Countries Served</span>
-      </div>
-      <div class="stat-item">
-        <span class="stat-num">100+</span>
-        <span class="stat-label">Happy Clients</span>
-      </div>
-      <div class="stat-item">
-        <span class="stat-num">24/7</span>
-        <span class="stat-label">AfterSales Support</span>
-      </div>
+      <div><div class="stat-num">6</div><div class="stat-lbl">Categories</div></div>
+      <div><div class="stat-num">30+</div><div class="stat-lbl">Products</div></div>
+      <div><div class="stat-num">1yr</div><div class="stat-lbl">Warranty</div></div>
+      <div><div class="stat-num">24/7</div><div class="stat-lbl">Support</div></div>
     </div>
   </div>
 </section>
 
-<!-- ABOUT -->
 <section id="about">
   <div class="about-grid">
-    <div>
-      <p class="section-label">Who I Am</p>
-      <h2 class="section-title">Sales Expert.<br><em>Technical Specialist.</em></h2>
-      <p class="section-body">I'm Luke Muga — a machinery sales professional based in Nairobi with hands-on experience selling, installing and commissioning industrial equipment across Kenya. My background in pneumatic vacuum lift systems gave me something most sales reps don't have: I can walk into a site, assess what's needed, install it, and train the operator. That technical credibility closes deals faster.</p>
-      <p class="section-body" style="margin-top:16px;">My existing network spans construction firms, factories, hospitals, car washes, farms and institutions in Nairobi and Mombasa — all active prospects for the machinery I represent.</p>
+    <div class="reveal">
+      <p class="sec-label">Who I Am</p>
+      <h2 class="sec-title">Sales Expert.<br><em>Technical Specialist.</em></h2>
+      <p class="sec-body">I'm Luke Muga — a machinery sales professional based in Nairobi with hands-on experience selling, installing and commissioning industrial equipment across Kenya. I can walk into a site, assess what's needed, install it, and train your operator.</p>
+      <p class="sec-body" style="margin-top:14px">Every product on this site comes with honest specs, real prices and full after-sales accountability from one person — me.</p>
     </div>
-    <div class="about-card">
-      <h3 class="about-card-title">The <span>Advantage</span></h3>
-      <p>Most machinery vendors send you a sales rep who reads from a brochure. I've personally assembled and repaired the equipment I sell. That difference matters when you need a real recommendation — not just a pitch.</p>
-      <p>When you work with me, you get pre-sale consultation, expert product matching, installation support and post-sale follow-through. One point of contact, full accountability.</p>
+    <div class="about-card reveal">
+      <h3 class="about-card-title">The <span>Difference</span></h3>
+      <p>Most machinery vendors send a sales rep who reads from a brochure. I've personally assembled and repaired the equipment I sell. That matters when you need a real recommendation.</p>
+      <p>Every product listed here I can install, service and train your team on. Technical credibility is what closes deals — and what keeps clients coming back.</p>
       <div class="about-tags">
-        <span class="tag">Nairobi</span>
-        <span class="tag">Mombasa</span>
-        <span class="tag">Technical Know-How</span>
+        <span class="tag">Nairobi</span><span class="tag">Mombasa</span>
+        <span class="tag">Free Installation</span><span class="tag">1-Year Warranty</span>
         <span class="tag">Free Site Assessment</span>
-        <span class="tag">After-Sales Service</span>
       </div>
     </div>
   </div>
 </section>
 
-<!-- PRODUCTS -->
-<section id="products">
-  <div class="products-intro">
-    <p class="section-label">What I Can Source For You</p>
-    <h2 class="section-title">The Right Machine,<br><em>Every Time</em></h2>
-    <p class="section-body">I work with Kenya's leading industrial machinery suppliers to get you quality equipment at competitive prices — with installation included where applicable.</p>
+<section id="catalogue">
+  <div class="cat-header">
+    <p class="sec-label">Full Product Catalogue</p>
+    <h2 class="sec-title">Browse by <em>Category</em></h2>
+    <p class="sec-body">All prices include free Nairobi delivery. Prices confirmed on order — subject to exchange rate.</p>
+    <div class="search-wrap" style="margin-top:24px">
+      <input type="text" class="search-input" id="searchInput" placeholder="Search… generator, floor scrubber, poshomill, vulcanizer">
+      <button class="search-btn" onclick="doSearch()">Search</button>
+    </div>
+    <div class="filter-tabs">
+      <button class="filter-btn active" onclick="filterCat('all',this)">All</button>
+      <button class="filter-btn" onclick="filterCat('gen',this)">⚡ Generators</button>
+      <button class="filter-btn" onclick="filterCat('clean',this)">🧹 Cleaning</button>
+      <button class="filter-btn" onclick="filterCat('const',this)">🏗️ Construction</button>
+      <button class="filter-btn" onclick="filterCat('garage',this)">🚗 Garage</button>
+      <button class="filter-btn" onclick="filterCat('agri',this)">🌿 Agricultural</button>
+      <button class="filter-btn" onclick="filterCat('tools',this)">🔧 Power Tools</button>
+    </div>
   </div>
-  <div class="products-grid">
-    <div class="product-card">
-      <div class="product-icon">⚡</div>
-      <h3>Power Generators</h3>
-      <p>Diesel and petrol generators for residential, commercial and industrial use. Silent sets, open sets, single and three-phase options available.</p>
-      <div class="product-examples">6.5KVA → 37.5KVA & beyond</div>
+
+  <p class="no-results" id="noResults">No products found. <a href="https://wa.me/254711378910" style="color:var(--copper)">WhatsApp Luke</a> for a custom quote.</p>
+
+  <!-- GENERATORS -->
+  <div class="cat-section" id="s-gen">
+    <div class="cat-section-header">
+      <div class="cat-icon-big">⚡</div>
+      <div><div class="cat-section-title">Power Generators</div><div class="cat-section-desc">Petrol &amp; diesel · Silent &amp; open sets · Single &amp; three-phase · 6.5KVA to 37.5KVA+</div></div>
     </div>
-    <div class="product-card">
-      <div class="product-icon">🧹</div>
-      <h3>Cleaning Machines</h3>
-      <p>Industrial floor scrubbers, road sweepers, pressure washers and car wash machines for commercial facilities, malls, hotels and garages.</p>
-      <div class="product-examples">Floor scrubbers · Pressure washers · Sweepers</div>
+    <div class="product-grid" id="pg-gen">
+
+      <div class="product-card reveal" data-cat="gen" data-tags="generator petrol 6.5kva open set home shop">
+        <div class="prod-img-wrap">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80" alt="6.5KVA Petrol Generator" loading="lazy">
+          <span class="prod-badge hot">Best Seller</span>
+          <a href="https://wa.me/254711378910?text=Hi%20Luke%2C%20quote%20for%206.5KVA%20Petrol%20Generator%20Open%20Set" class="prod-wa" target="_blank">💬 Quick Quote</a>
+        </div>
+        <div class="prod-body">
+          <div class="prod-name">6.5KVA Petrol Generator — Open Set</div>
+          <div class="prod-desc">Reliable backup power for homes, small shops and offices. Easy pull-start, long run time, low maintenance.</div>
+          <div class="prod-specs"><span class="spec">6.5 KVA</span><span class="spec">Single Phase</span><span class="spec">Petrol</span><span class="spec">Pull Start</span><span class="spec">1yr Warranty</span></div>
+          <div class="prod-price-row">
+            <div class="prod-price"><span class="ksh">KSh</span>97,000</div>
+            <button class="prod-cta" onclick="wa('6.5KVA Petrol Generator Open Set','97,000')">Get Quote</button>
+          </div>
+          <div class="prod-avail in">In Stock — Nairobi</div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="gen" data-tags="generator diesel 9.5kva silent hotel hospital office">
+        <div class="prod-img-wrap">
+          <img src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=600&q=80" alt="9.5KVA Silent Generator" loading="lazy">
+          <span class="prod-badge hot">Popular</span>
+          <a href="https://wa.me/254711378910?text=Hi%20Luke%2C%20quote%20for%209.5KVA%20Silent%20Generator" class="prod-wa" target="_blank">💬 Quick Quote</a>
+        </div>
+        <div class="prod-body">
+          <div class="prod-name">9.5KVA Diesel Generator — Silent Set</div>
+          <div class="prod-desc">Ultra-quiet operation for hotels, offices, hospitals and apartments. Low fuel consumption.</div>
+          <div class="prod-specs"><span class="spec">9.5 KVA</span><span class="spec">Single Phase</span><span class="spec">Diesel</span><span class="spec">Silent</span><span class="spec">Electric Start</span></div>
+          <div class="prod-price-row">
+            <div class="prod-price"><span class="ksh">KSh</span>109,000</div>
+            <button class="prod-cta" onclick="wa('9.5KVA Diesel Silent Generator','109,000')">Get Quote</button>
+          </div>
+          <div class="prod-avail in">In Stock</div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="gen" data-tags="generator diesel 15kva three phase 3-phase factory school silent">
+        <div class="prod-img-wrap">
+          <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=600&q=80" alt="15KVA 3-Phase Generator" loading="lazy">
+          <span class="prod-badge">3-Phase</span>
+          <a href="https://wa.me/254711378910?text=Hi%20Luke%2C%20quote%20for%2015KVA%203-Phase%20Generator" class="prod-wa" target="_blank">💬 Quick Quote</a>
+        </div>
+        <div class="prod-body">
+          <div class="prod-name">15KVA Diesel Generator — Silent, 3-Phase</div>
+          <div class="prod-desc">Three-phase power for factories, schools, large offices and commercial buildings. ATS ready.</div>
+          <div class="prod-specs"><span class="spec">15 KVA</span><span class="spec">3-Phase</span><span class="spec">Diesel</span><span class="spec">Silent</span><span class="spec">ATS Ready</span></div>
+          <div class="prod-price-row">
+            <div class="prod-price"><span class="ksh">KSh</span>235,000</div>
+            <button class="prod-cta" onclick="wa('15KVA 3-Phase Silent Generator','235,000')">Get Quote</button>
+          </div>
+          <div class="prod-avail in">In Stock</div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="gen" data-tags="generator diesel 25kva three phase industrial hospital">
+        <div class="prod-img-wrap">
+          <img src="https://images.unsplash.com/photo-1611791485461-26e21f4e2e52?w=600&q=80" alt="25KVA Generator" loading="lazy">
+          <span class="prod-badge">Industrial</span>
+          <a href="https://wa.me/254711378910?text=Hi%20Luke%2C%2025KVA%20generator%20enquiry" class="prod-wa" target="_blank">💬 Quick Quote</a>
+        </div>
+        <div class="prod-body">
+          <div class="prod-name">25KVA Diesel Generator — 3-Phase Silent</div>
+          <div class="prod-desc">For hospitals, factories and large commercial facilities. Low fuel alert, electric start, silent canopy.</div>
+          <div class="prod-specs"><span class="spec">25 KVA</span><span class="spec">3-Phase</span><span class="spec">Diesel</span><span class="spec">Silent</span><span class="spec">Low Fuel Alert</span></div>
+          <div class="prod-price-row">
+            <div class="prod-price"><span class="ksh">KSh</span>380,000</div>
+            <button class="prod-cta" onclick="wa('25KVA 3-Phase Silent Generator','380,000')">Get Quote</button>
+          </div>
+          <div class="prod-avail order">Order — 5–7 days</div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="gen" data-tags="generator diesel 37.5kva three phase heavy duty large">
+        <div class="prod-img-wrap">
+          <img src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=600&q=80" alt="37.5KVA Generator" loading="lazy">
+          <span class="prod-badge">Heavy Duty</span>
+          <a href="https://wa.me/254711378910?text=Hi%20Luke%2C%2037.5KVA%20generator%20enquiry" class="prod-wa" target="_blank">💬 Quick Quote</a>
+        </div>
+        <div class="prod-body">
+          <div class="prod-name">37.5KVA Diesel Generator — 3-Phase</div>
+          <div class="prod-desc">Top-tier power for large industrial applications, continuous operation and major facilities.</div>
+          <div class="prod-specs"><span class="spec">37.5 KVA</span><span class="spec">3-Phase</span><span class="spec">Diesel</span><span class="spec">ATS</span><span class="spec">Remote Start</span></div>
+          <div class="prod-price-row">
+            <div class="prod-price"><span class="ksh">KSh</span>570,000</div>
+            <button class="prod-cta" onclick="wa('37.5KVA 3-Phase Generator','570,000')">Get Quote</button>
+          </div>
+          <div class="prod-avail order">Order — 7–10 days</div>
+        </div>
+      </div>
+
     </div>
-    <div class="product-card">
-      <div class="product-icon">🏗️</div>
-      <h3>Construction Machines</h3>
-      <p>Concrete mixers, concrete hoists, earth augers, cabro cutters and welding machines for contractors and construction companies.</p>
-      <div class="product-examples">Mixers · Hoists · Welders · Cutters</div>
+  </div>
+
+  <!-- CLEANING -->
+  <div class="cat-section" id="s-clean">
+    <div class="cat-section-header">
+      <div class="cat-icon-big">🧹</div>
+      <div><div class="cat-section-title">Cleaning Machines</div><div class="cat-section-desc">Floor scrubbers · Road sweepers · Pressure washers · Car wash machines</div></div>
     </div>
-    <div class="product-card">
-      <div class="product-icon">🔧</div>
-      <h3>Power Tools & Equipment</h3>
-      <p>Professional-grade rotary hammers, jigsaws, cut-off saws, routers and tool kits for tradespeople and industrial workshops.</p>
-      <div class="product-examples">800W → 2100W range</div>
+    <div class="product-grid" id="pg-clean">
+
+      <div class="product-card reveal" data-cat="clean" data-tags="floor scrubber walk behind hotel hospital mall warehouse cleaning">
+        <div class="prod-img-wrap">
+          <img src="https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?w=600&q=80" alt="Floor Scrubber" loading="lazy">
+          <span class="prod-badge hot">Hotel Favourite</span>
+          <a href="https://wa.me/254711378910?text=Hi%20Luke%2C%20floor%20scrubber%20enquiry" class="prod-wa" target="_blank">💬 Quick Quote</a>
+        </div>
+        <div class="prod-body">
+          <div class="prod-name">Industrial Floor Scrubber — Walk-Behind</div>
+          <div class="prod-desc">Cleans and dries floors simultaneously. Ideal for hotels, hospitals, malls, warehouses and schools.</div>
+          <div class="prod-specs"><span class="spec">430mm Brush</span><span class="spec">45L Tank</span><span class="spec">1500m²/hr</span><span class="spec">Electric</span></div>
+          <div class="prod-price-row">
+            <div class="prod-price"><span class="ksh">KSh</span>72,000</div>
+            <button class="prod-cta" onclick="wa('Industrial Floor Scrubber Walk-Behind','72,000')">Get Quote</button>
+          </div>
+          <div class="prod-avail in">In Stock</div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="clean" data-tags="ride on floor scrubber large warehouse factory airport cleaning">
+        <div class="prod-img-wrap">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80" alt="Ride-On Scrubber" loading="lazy">
+          <span class="prod-badge">Large Spaces</span>
+          <a href="https://wa.me/254711378910?text=Hi%20Luke%2C%20ride-on%20scrubber%20enquiry" class="prod-wa" target="_blank">💬 Quick Quote</a>
+        </div>
+        <div class="prod-body">
+          <div class="prod-name">Ride-On Floor Scrubber — Large Capacity</div>
+          <div class="prod-desc">For warehouses, factories and malls. Operator rides for efficiency over vast floor areas.</div>
+          <div class="prod-specs"><span class="spec">700mm Brush</span><span class="spec">100L Tank</span><span class="spec">4500m²/hr</span><span class="spec">Battery</span></div>
+          <div class="prod-price-row">
+            <div class="prod-price"><span class="ksh">KSh</span>230,000</div>
+            <button class="prod-cta" onclick="wa('Ride-On Floor Scrubber','230,000')">Get Quote</button>
+          </div>
+          <div class="prod-avail order">Order — 5–7 days</div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="clean" data-tags="pressure washer high pressure industrial cleaning vehicle building">
+        <div class="prod-img-wrap">
+          <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=600&q=80" alt="Pressure Washer" loading="lazy">
+          <span class="prod-badge hot">Best Seller</span>
+          <a href="https://wa.me/254711378910?text=Hi%20Luke%2C%20pressure%20washer%20enquiry" class="prod-wa" target="_blank">💬 Quick Quote</a>
+        </div>
+        <div class="prod-body">
+          <div class="prod-name">Industrial Pressure Washer — 180 Bar</div>
+          <div class="prod-desc">Heavy-duty pressure washing for vehicles, building exteriors, driveways and industrial equipment.</div>
+          <div class="prod-specs"><span class="spec">180 Bar</span><span class="spec">2200W</span><span class="spec">Electric</span><span class="spec">10m Hose</span></div>
+          <div class="prod-price-row">
+            <div class="prod-price"><span class="ksh">KSh</span>38,500</div>
+            <button class="prod-cta" onclick="wa('Industrial Pressure Washer 180 Bar','38,500')">Get Quote</button>
+          </div>
+          <div class="prod-avail in">In Stock</div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="clean" data-tags="road sweeper outdoor compound parking lot factory cleaning">
+        <div class="prod-img-wrap">
+          <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=600&q=80" alt="Road Sweeper" loading="lazy">
+          <span class="prod-badge" style="background:var(--green)">New Arrival</span>
+          <a href="https://wa.me/254711378910?text=Hi%20Luke%2C%20road%20sweeper%20enquiry" class="prod-wa" target="_blank">💬 Quick Quote</a>
+        </div>
+        <div class="prod-body">
+          <div class="prod-name">Industrial Road Sweeper — Outdoor</div>
+          <div class="prod-desc">For parking lots, compounds, factories and road surfaces. Collects dust, debris and waste efficiently.</div>
+          <div class="prod-specs"><span class="spec">Petrol Engine</span><span class="spec">1m Sweep Width</span><span class="spec">80L Hopper</span></div>
+          <div class="prod-price-row">
+            <div class="prod-price"><span class="ksh">KSh</span>145,000</div>
+            <button class="prod-cta" onclick="wa('Industrial Road Sweeper','145,000')">Get Quote</button>
+          </div>
+          <div class="prod-avail order">Order — 5 days</div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="clean" data-tags="car wash machine professional petrol station garage">
+        <div class="prod-img-wrap">
+          <img src="https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?w=600&q=80" alt="Car Wash Machine" loading="lazy">
+          <span class="prod-badge hot">Garage Essential</span>
+          <a href="https://wa.me/254711378910?text=Hi%20Luke%2C%20car%20wash%20machine%20enquiry" class="prod-wa" target="_blank">💬 Quick Quote</a>
+        </div>
+        <div class="prod-body">
+          <div class="prod-name">Professional Car Wash Machine</div>
+          <div class="prod-desc">For car wash businesses, petrol stations and fleet operators. High pressure, hot &amp; cold options.</div>
+          <div class="prod-specs"><span class="spec">150 Bar</span><span class="spec">Hot &amp; Cold</span><span class="spec">3-Phase</span><span class="spec">Commercial</span></div>
+          <div class="prod-price-row">
+            <div class="prod-price"><span class="ksh">KSh</span>62,000</div>
+            <button class="prod-cta" onclick="wa('Professional Car Wash Machine','62,000')">Get Quote</button>
+          </div>
+          <div class="prod-avail in">In Stock</div>
+        </div>
+      </div>
+
     </div>
-    <div class="product-card">
-      <div class="product-icon">🚗</div>
-      <h3>Garage Equipment</h3>
-      <p>Tyre vulcanizers, wheel balancers, optical wheel alignment, oil drainers, air compressors and engine cranes for auto repair shops.</p>
-      <div class="product-examples">Vulcanizers · Wheel balancers · Compressors</div>
+  </div>
+
+  <!-- CONSTRUCTION -->
+  <div class="cat-section" id="s-const">
+    <div class="cat-section-header">
+      <div class="cat-icon-big">🏗️</div>
+      <div><div class="cat-section-title">Construction Machines</div><div class="cat-section-desc">Concrete mixers · Hoists · Welders · Earth augers · Cabro cutters</div></div>
     </div>
-    <div class="product-card">
-      <div class="product-icon">🌿</div>
-      <h3>Agricultural Machines</h3>
-      <p>Lawn mowers, feed choppers, irrigation sets, posho mills, oil pressing machines and earth augers for farms and agri-businesses.</p>
-      <div class="product-examples">Choppers · Irrigation · Posho mills</div>
+    <div class="product-grid" id="pg-const">
+
+      <div class="product-card reveal" data-cat="const" data-tags="concrete mixer 500l electric construction site contractor">
+        <div class="prod-img-wrap">
+          <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=600&q=80" alt="Concrete Mixer" loading="lazy">
+          <span class="prod-badge hot">Site Essential</span>
+          <a href="https://wa.me/254711378910?text=Hi%20Luke%2C%20concrete%20mixer%20enquiry" class="prod-wa" target="_blank">💬 Quick Quote</a>
+        </div>
+        <div class="prod-body">
+          <div class="prod-name">Concrete Mixer — 500L Electric</div>
+          <div class="prod-desc">Heavy-duty concrete mixer for construction sites, contractors and infrastructure projects.</div>
+          <div class="prod-specs"><span class="spec">500L Drum</span><span class="spec">Electric</span><span class="spec">3-Phase</span><span class="spec">Heavy Duty</span></div>
+          <div class="prod-price-row">
+            <div class="prod-price"><span class="ksh">KSh</span>85,000</div>
+            <button class="prod-cta" onclick="wa('500L Concrete Mixer Electric','85,000')">Get Quote</button>
+          </div>
+          <div class="prod-avail in">In Stock</div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="const" data-tags="concrete hoist 1 tonne construction materials lifting">
+        <div class="prod-img-wrap">
+          <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80" alt="Concrete Hoist" loading="lazy">
+          <span class="prod-badge">High Capacity</span>
+          <a href="https://wa.me/254711378910?text=Hi%20Luke%2C%20concrete%20hoist%20enquiry" class="prod-wa" target="_blank">💬 Quick Quote</a>
+        </div>
+        <div class="prod-body">
+          <div class="prod-name">Concrete Hoist — 1 Tonne Capacity</div>
+          <div class="prod-desc">Vertical material hoisting for multi-storey construction. Moves concrete, bricks and materials efficiently.</div>
+          <div class="prod-specs"><span class="spec">1000 kg</span><span class="spec">Electric</span><span class="spec">30m Mast</span><span class="spec">CE Certified</span></div>
+          <div class="prod-price-row">
+            <div class="prod-price"><span class="ksh">KSh</span>530,000</div>
+            <button class="prod-cta" onclick="wa('1 Tonne Concrete Hoist','530,000')">Get Quote</button>
+          </div>
+          <div class="prod-avail order">Order — 7 days</div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="const" data-tags="welding machine arc welder mma250 construction fabrication">
+        <div class="prod-img-wrap">
+          <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=600&q=80" alt="Welding Machine" loading="lazy">
+          <span class="prod-badge hot">Welder's Pick</span>
+          <a href="https://wa.me/254711378910?text=Hi%20Luke%2C%20welding%20machine%20enquiry" class="prod-wa" target="_blank">💬 Quick Quote</a>
+        </div>
+        <div class="prod-body">
+          <div class="prod-name">MMA250 Arc Welding Machine</div>
+          <div class="prod-desc">Professional arc welder for steel fabrication, construction sites and metalwork workshops.</div>
+          <div class="prod-specs"><span class="spec">250A</span><span class="spec">IGBT Inverter</span><span class="spec">Single Phase</span><span class="spec">Portable</span></div>
+          <div class="prod-price-row">
+            <div class="prod-price"><span class="ksh">KSh</span>31,500</div>
+            <button class="prod-cta" onclick="wa('MMA250 Arc Welding Machine','31,500')">Get Quote</button>
+          </div>
+          <div class="prod-avail in">In Stock</div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="const" data-tags="earth auger petrol ground drill fence post planting">
+        <div class="prod-img-wrap">
+          <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=600&q=80" alt="Earth Auger" loading="lazy">
+          <span class="prod-badge" style="background:var(--green)">In Demand</span>
+          <a href="https://wa.me/254711378910?text=Hi%20Luke%2C%20earth%20auger%20enquiry" class="prod-wa" target="_blank">💬 Quick Quote</a>
+        </div>
+        <div class="prod-body">
+          <div class="prod-name">Petrol Earth Auger — Ground Drill</div>
+          <div class="prod-desc">For fence posts, tree planting, soil sampling and utility pole installation. Variable bit sizes.</div>
+          <div class="prod-specs"><span class="spec">52cc Engine</span><span class="spec">200/300mm Bit</span><span class="spec">1m Depth</span></div>
+          <div class="prod-price-row">
+            <div class="prod-price"><span class="ksh">KSh</span>48,000</div>
+            <button class="prod-cta" onclick="wa('Petrol Earth Auger Ground Drill','48,000')">Get Quote</button>
+          </div>
+          <div class="prod-avail in">In Stock</div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="const" data-tags="cabro cutter paving block concrete cutting construction">
+        <div class="prod-img-wrap">
+          <img src="https://images.unsplash.com/photo-1565814329452-e1efa11c5b89?w=600&q=80" alt="Cabro Cutter" loading="lazy">
+          <span class="prod-badge">Paving Pro</span>
+          <a href="https://wa.me/254711378910?text=Hi%20Luke%2C%20cabro%20cutter%20enquiry" class="prod-wa" target="_blank">💬 Quick Quote</a>
+        </div>
+        <div class="prod-body">
+          <div class="prod-name">Cabro &amp; Concrete Block Cutter</div>
+          <div class="prod-desc">Precision cutting of paving blocks, tiles and concrete slabs. Essential for cabro paving contractors.</div>
+          <div class="prod-specs"><span class="spec">14" Diamond Blade</span><span class="spec">Petrol</span><span class="spec">Wet Cutting</span></div>
+          <div class="prod-price-row">
+            <div class="prod-price"><span class="ksh">KSh</span>68,000</div>
+            <button class="prod-cta" onclick="wa('Cabro Concrete Block Cutter','68,000')">Get Quote</button>
+          </div>
+          <div class="prod-avail in">In Stock</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- GARAGE -->
+  <div class="cat-section" id="s-garage">
+    <div class="cat-section-header">
+      <div class="cat-icon-big">🚗</div>
+      <div><div class="cat-section-title">Garage Equipment</div><div class="cat-section-desc">Vulcanizers · Wheel balancers · Alignment machines · Compressors · Car lifts</div></div>
+    </div>
+    <div class="product-grid" id="pg-garage">
+
+      <div class="product-card reveal" data-cat="garage" data-tags="tyre vulcanizer electric garage petrol station repair">
+        <div class="prod-img-wrap">
+          <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=600&q=80" alt="Tyre Vulcanizer" loading="lazy">
+          <span class="prod-badge hot">Garage Must-Have</span>
+          <a href="https://wa.me/254711378910?text=Hi%20Luke%2C%20tyre%20vulcanizer%20enquiry" class="prod-wa" target="_blank">💬 Quick Quote</a>
+        </div>
+        <div class="prod-body">
+          <div class="prod-name">Electric Tyre Vulcanizer — Professional</div>
+          <div class="prod-desc">Fast, reliable tyre repair for garages, petrol stations and roadside repair shops.</div>
+          <div class="prod-specs"><span class="spec">Electric</span><span class="spec">Fast Heat-Up</span><span class="spec">All Tyre Sizes</span><span class="spec">220V</span></div>
+          <div class="prod-price-row">
+            <div class="prod-price"><span class="ksh">KSh</span>38,000</div>
+            <button class="prod-cta" onclick="wa('Electric Tyre Vulcanizer','38,000')">Get Quote</button>
+          </div>
+          <div class="prod-avail in">In Stock</div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="garage" data-tags="wheel balancer computerised digital garage car suv">
+        <div class="prod-img-wrap">
+          <img src="https://images.unsplash.com/photo-1625047509248-ec889cbff17f?w=600&q=80" alt="Wheel Balancer" loading="lazy">
+          <span class="prod-badge">Digital</span>
+          <a href="https://wa.me/254711378910?text=Hi%20Luke%2C%20wheel%20balancer%20enquiry" class="prod-wa" target="_blank">💬 Quick Quote</a>
+        </div>
+        <div class="prod-body">
+          <div class="prod-name">Computerised Wheel Balancer — Digital</div>
+          <div class="prod-desc">Precision digital balancing for car, SUV and light truck wheels. Fast cycle, easy operation.</div>
+          <div class="prod-specs"><span class="spec">Digital Display</span><span class="spec">Auto Spin</span><span class="spec">±1g Accuracy</span></div>
+          <div class="prod-price-row">
+            <div class="prod-price"><span class="ksh">KSh</span>95,000</div>
+            <button class="prod-cta" onclick="wa('Computerised Wheel Balancer Digital','95,000')">Get Quote</button>
+          </div>
+          <div class="prod-avail in">In Stock</div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="garage" data-tags="wheel alignment optical 3d machine garage all vehicles">
+        <div class="prod-img-wrap">
+          <img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=600&q=80" alt="Wheel Alignment Machine" loading="lazy">
+          <span class="prod-badge" style="background:var(--green)">Premium</span>
+          <a href="https://wa.me/254711378910?text=Hi%20Luke%2C%20wheel%20alignment%20machine%20enquiry" class="prod-wa" target="_blank">💬 Quick Quote</a>
+        </div>
+        <div class="prod-body">
+          <div class="prod-name">3D Optical Wheel Alignment Machine</div>
+          <div class="prod-desc">Full 3D alignment for all vehicle types. Colour display, compact and easy to install in any bay.</div>
+          <div class="prod-specs"><span class="spec">3D Optical</span><span class="spec">All Vehicles</span><span class="spec">Colour Display</span></div>
+          <div class="prod-price-row">
+            <div class="prod-price"><span class="ksh">KSh</span>280,000</div>
+            <button class="prod-cta" onclick="wa('3D Optical Wheel Alignment Machine','280,000')">Get Quote</button>
+          </div>
+          <div class="prod-avail order">Order — 7 days</div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="garage" data-tags="air compressor 1000l industrial spray painting pneumatic tools">
+        <div class="prod-img-wrap">
+          <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=600&q=80" alt="Air Compressor" loading="lazy">
+          <span class="prod-badge">Industrial</span>
+          <a href="https://wa.me/254711378910?text=Hi%20Luke%2C%20air%20compressor%20enquiry" class="prod-wa" target="_blank">💬 Quick Quote</a>
+        </div>
+        <div class="prod-body">
+          <div class="prod-name">1000L Industrial Air Compressor</div>
+          <div class="prod-desc">High-volume compressed air for spray painting, tyre inflation and pneumatic tools.</div>
+          <div class="prod-specs"><span class="spec">1000L Tank</span><span class="spec">3-Phase</span><span class="spec">10 Bar</span><span class="spec">3HP Motor</span></div>
+          <div class="prod-price-row">
+            <div class="prod-price"><span class="ksh">KSh</span>520,000</div>
+            <button class="prod-cta" onclick="wa('1000L Industrial Air Compressor','520,000')">Get Quote</button>
+          </div>
+          <div class="prod-avail order">Order — 5–7 days</div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="garage" data-tags="car lift hydraulic 2 post garage service centre vehicle">
+        <div class="prod-img-wrap">
+          <img src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=600&q=80" alt="2-Post Car Lift" loading="lazy">
+          <span class="prod-badge hot">Popular</span>
+          <a href="https://wa.me/254711378910?text=Hi%20Luke%2C%202-post%20car%20lift%20enquiry" class="prod-wa" target="_blank">💬 Quick Quote</a>
+        </div>
+        <div class="prod-body">
+          <div class="prod-name">2-Post Hydraulic Car Lift</div>
+          <div class="prod-desc">Raise vehicles safely for undercarriage repairs. Built for busy professional garages.</div>
+          <div class="prod-specs"><span class="spec">4-Tonne Capacity</span><span class="spec">Hydraulic</span><span class="spec">2-Post</span><span class="spec">Safety Lock</span></div>
+          <div class="prod-price-row">
+            <div class="prod-price"><span class="ksh">KSh</span>185,000</div>
+            <button class="prod-cta" onclick="wa('2-Post Hydraulic Car Lift','185,000')">Get Quote</button>
+          </div>
+          <div class="prod-avail in">In Stock</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- AGRICULTURAL -->
+  <div class="cat-section" id="s-agri">
+    <div class="cat-section-header">
+      <div class="cat-icon-big">🌿</div>
+      <div><div class="cat-section-title">Agricultural Machines</div><div class="cat-section-desc">Posho mills · Feed choppers · Irrigation · Milking machines · Oil press · Lawn mowers</div></div>
+    </div>
+    <div class="product-grid" id="pg-agri">
+
+      <div class="product-card reveal" data-cat="agri" data-tags="posho mill electric maize grinding farm business">
+        <div class="prod-img-wrap">
+          <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&q=80" alt="Posho Mill" loading="lazy">
+          <span class="prod-badge hot">Farm Staple</span>
+          <a href="https://wa.me/254711378910?text=Hi%20Luke%2C%20posho%20mill%20enquiry" class="prod-wa" target="_blank">💬 Quick Quote</a>
+        </div>
+        <div class="prod-body">
+          <div class="prod-name">Electric Posho Mill — Maize Grinding</div>
+          <div class="prod-desc">High-capacity maize milling for rural businesses. Fast throughput, easy to operate and maintain.</div>
+          <div class="prod-specs"><span class="spec">500kg/hr</span><span class="spec">Single Phase</span><span class="spec">Electric</span><span class="spec">Low Noise</span></div>
+          <div class="prod-price-row">
+            <div class="prod-price"><span class="ksh">KSh</span>68,000</div>
+            <button class="prod-cta" onclick="wa('Electric Posho Mill Maize Grinding','68,000')">Get Quote</button>
+          </div>
+          <div class="prod-avail in">In Stock</div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="agri" data-tags="feed chopper chaff cutter electric dairy farm livestock">
+        <div class="prod-img-wrap">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600&q=80" alt="Feed Chopper" loading="lazy">
+          <span class="prod-badge">Dairy Essential</span>
+          <a href="https://wa.me/254711378910?text=Hi%20Luke%2C%20feed%20chopper%20enquiry" class="prod-wa" target="_blank">💬 Quick Quote</a>
+        </div>
+        <div class="prod-body">
+          <div class="prod-name">Electric Feed Chopper — Chaff Cutter</div>
+          <div class="prod-desc">Chops Napier grass, silage and crop residues for livestock feed. Essential for dairy and beef farms.</div>
+          <div class="prod-specs"><span class="spec">800kg/hr</span><span class="spec">Electric</span><span class="spec">Adjustable Cut</span><span class="spec">Heavy Duty</span></div>
+          <div class="prod-price-row">
+            <div class="prod-price"><span class="ksh">KSh</span>45,000</div>
+            <button class="prod-cta" onclick="wa('Electric Feed Chopper Chaff Cutter','45,000')">Get Quote</button>
+          </div>
+          <div class="prod-avail in">In Stock</div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="agri" data-tags="lawn mower honda self propelled hotel school grounds">
+        <div class="prod-img-wrap">
+          <img src="https://images.unsplash.com/photo-1558904541-efa843a96f01?w=600&q=80" alt="Lawn Mower" loading="lazy">
+          <span class="prod-badge hot">Honda Engine</span>
+          <a href="https://wa.me/254711378910?text=Hi%20Luke%2C%20Honda%20lawn%20mower%20enquiry" class="prod-wa" target="_blank">💬 Quick Quote</a>
+        </div>
+        <div class="prod-body">
+          <div class="prod-name">Honda Self-Propelled Lawn Mower</div>
+          <div class="prod-desc">Reliable Honda-engine mower for hotels, schools, golf courses and large residential grounds.</div>
+          <div class="prod-specs"><span class="spec">Honda 5.5HP</span><span class="spec">21" Cut</span><span class="spec">Self-Propelled</span><span class="spec">Grass Bag</span></div>
+          <div class="prod-price-row">
+            <div class="prod-price"><span class="ksh">KSh</span>62,000</div>
+            <button class="prod-cta" onclick="wa('Honda Self-Propelled Lawn Mower','62,000')">Get Quote</button>
+          </div>
+          <div class="prod-avail in">In Stock</div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="agri" data-tags="milking machine electric dairy 2 bucket farm cow">
+        <div class="prod-img-wrap">
+          <img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?w=600&q=80" alt="Milking Machine" loading="lazy">
+          <span class="prod-badge" style="background:var(--green)">Dairy Pro</span>
+          <a href="https://wa.me/254711378910?text=Hi%20Luke%2C%20milking%20machine%20enquiry" class="prod-wa" target="_blank">💬 Quick Quote</a>
+        </div>
+        <div class="prod-body">
+          <div class="prod-name">Electric Milking Machine — 2-Bucket</div>
+          <div class="prod-desc">Hygienic milking for dairy farms. Reduces labour, improves milk quality, two cows simultaneously.</div>
+          <div class="prod-specs"><span class="spec">2-Bucket</span><span class="spec">Vacuum Pump</span><span class="spec">SS Construction</span></div>
+          <div class="prod-price-row">
+            <div class="prod-price"><span class="ksh">KSh</span>95,000</div>
+            <button class="prod-cta" onclick="wa('Electric Milking Machine 2-Bucket','95,000')">Get Quote</button>
+          </div>
+          <div class="prod-avail in">In Stock</div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="agri" data-tags="oil press machine sunflower soya groundnut cold hot">
+        <div class="prod-img-wrap">
+          <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=600&q=80" alt="Oil Press Machine" loading="lazy">
+          <span class="prod-badge">Value Add</span>
+          <a href="https://wa.me/254711378910?text=Hi%20Luke%2C%20oil%20press%20machine%20enquiry" class="prod-wa" target="_blank">💬 Quick Quote</a>
+        </div>
+        <div class="prod-body">
+          <div class="prod-name">Oil Pressing Machine — Cold &amp; Hot Press</div>
+          <div class="prod-desc">Process sunflower, soya and groundnuts into oil. Perfect for agribusiness value-addition ventures.</div>
+          <div class="prod-specs"><span class="spec">Cold &amp; Hot Press</span><span class="spec">30kg/hr</span><span class="spec">Multi-Seed</span><span class="spec">Electric</span></div>
+          <div class="prod-price-row">
+            <div class="prod-price"><span class="ksh">KSh</span>78,000</div>
+            <button class="prod-cta" onclick="wa('Oil Pressing Machine Cold Hot Press','78,000')">Get Quote</button>
+          </div>
+          <div class="prod-avail order">Order — 4 days</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- POWER TOOLS -->
+  <div class="cat-section" id="s-tools">
+    <div class="cat-section-header">
+      <div class="cat-icon-big">🔧</div>
+      <div><div class="cat-section-title">Power Tools &amp; Equipment</div><div class="cat-section-desc">Rotary hammers · Grinders · Jigsaws · Routers · Tool kits · Cut-off saws</div></div>
+    </div>
+    <div class="product-grid" id="pg-tools">
+
+      <div class="product-card reveal" data-cat="tools" data-tags="rotary hammer drill sds 800w concrete masonry construction">
+        <div class="prod-img-wrap">
+          <img src="https://images.unsplash.com/photo-1572981779307-38b8cabb2407?w=600&q=80" alt="Rotary Hammer" loading="lazy">
+          <span class="prod-badge hot">Contractor Pick</span>
+          <a href="https://wa.me/254711378910?text=Hi%20Luke%2C%20rotary%20hammer%20enquiry" class="prod-wa" target="_blank">💬 Quick Quote</a>
+        </div>
+        <div class="prod-body">
+          <div class="prod-name">SDS+ Rotary Hammer Drill — 800W</div>
+          <div class="prod-desc">Drills into concrete, masonry and stone. 3-in-1: drill, hammer drill and chisel mode.</div>
+          <div class="prod-specs"><span class="spec">800W</span><span class="spec">SDS+</span><span class="spec">3-Mode</span><span class="spec">26mm Chuck</span></div>
+          <div class="prod-price-row">
+            <div class="prod-price"><span class="ksh">KSh</span>18,500</div>
+            <button class="prod-cta" onclick="wa('SDS+ Rotary Hammer Drill 800W','18,500')">Get Quote</button>
+          </div>
+          <div class="prod-avail in">In Stock</div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="tools" data-tags="angle grinder 2100w heavy duty metal stone cutting">
+        <div class="prod-img-wrap">
+          <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80" alt="Angle Grinder" loading="lazy">
+          <span class="prod-badge hot">Best Seller</span>
+          <a href="https://wa.me/254711378910?text=Hi%20Luke%2C%20angle%20grinder%20enquiry" class="prod-wa" target="_blank">💬 Quick Quote</a>
+        </div>
+        <div class="prod-body">
+          <div class="prod-name">Heavy-Duty Angle Grinder — 2100W</div>
+          <div class="prod-desc">Cuts, grinds and polishes metal, stone and tiles. Variable speed for precision on all materials.</div>
+          <div class="prod-specs"><span class="spec">2100W</span><span class="spec">230mm Disc</span><span class="spec">Variable Speed</span></div>
+          <div class="prod-price-row">
+            <div class="prod-price"><span class="ksh">KSh</span>14,500</div>
+            <button class="prod-cta" onclick="wa('Heavy Duty Angle Grinder 2100W','14,500')">Get Quote</button>
+          </div>
+          <div class="prod-avail in">In Stock</div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="tools" data-tags="jigsaw professional 750w variable speed wood metal cutting">
+        <div class="prod-img-wrap">
+          <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&q=80" alt="Jigsaw" loading="lazy">
+          <span class="prod-badge">Precision Cut</span>
+          <a href="https://wa.me/254711378910?text=Hi%20Luke%2C%20jigsaw%20enquiry" class="prod-wa" target="_blank">💬 Quick Quote</a>
+        </div>
+        <div class="prod-body">
+          <div class="prod-name">Professional Jigsaw — 750W Variable Speed</div>
+          <div class="prod-desc">Cuts curves and straight lines in wood, metal and plastic. Pendulum action for faster cuts.</div>
+          <div class="prod-specs"><span class="spec">750W</span><span class="spec">Pendulum Action</span><span class="spec">Laser Guide</span></div>
+          <div class="prod-price-row">
+            <div class="prod-price"><span class="ksh">KSh</span>12,400</div>
+            <button class="prod-cta" onclick="wa('Professional Jigsaw 750W','12,400')">Get Quote</button>
+          </div>
+          <div class="prod-avail in">In Stock</div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="tools" data-tags="tool kit 115 piece professional workshop hand tools set">
+        <div class="prod-img-wrap">
+          <img src="https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=600&q=80" alt="Tool Kit" loading="lazy">
+          <span class="prod-badge" style="background:var(--green)">Complete Set</span>
+          <a href="https://wa.me/254711378910?text=Hi%20Luke%2C%20115-piece%20tool%20kit%20enquiry" class="prod-wa" target="_blank">💬 Quick Quote</a>
+        </div>
+        <div class="prod-body">
+          <div class="prod-name">115-Piece Professional Tool Kit</div>
+          <div class="prod-desc">Complete hand tool set for tradespeople and workshops. Chrome vanadium steel, hard carry case.</div>
+          <div class="prod-specs"><span class="spec">115 Pieces</span><span class="spec">CrV Steel</span><span class="spec">Hard Case</span></div>
+          <div class="prod-price-row">
+            <div class="prod-price"><span class="ksh">KSh</span>22,000</div>
+            <button class="prod-cta" onclick="wa('115-Piece Professional Tool Kit','22,000')">Get Quote</button>
+          </div>
+          <div class="prod-avail in">In Stock</div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="tools" data-tags="wood router 2100w variable speed furniture carpentry">
+        <div class="prod-img-wrap">
+          <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=600&q=80" alt="Wood Router" loading="lazy">
+          <span class="prod-badge">Woodworking</span>
+          <a href="https://wa.me/254711378910?text=Hi%20Luke%2C%20wood%20router%20enquiry" class="prod-wa" target="_blank">💬 Quick Quote</a>
+        </div>
+        <div class="prod-body">
+          <div class="prod-name">Wood Router — 2100W Variable Speed</div>
+          <div class="prod-desc">Shapes, trims and cuts wood with precision. Essential for furniture makers and carpentry workshops.</div>
+          <div class="prod-specs"><span class="spec">2100W</span><span class="spec">8/12mm Collet</span><span class="spec">Variable Speed</span></div>
+          <div class="prod-price-row">
+            <div class="prod-price"><span class="ksh">KSh</span>16,800</div>
+            <button class="prod-cta" onclick="wa('Wood Router 2100W Variable Speed','16,800')">Get Quote</button>
+          </div>
+          <div class="prod-avail in">In Stock</div>
+        </div>
+      </div>
+
     </div>
   </div>
 </section>
 
-<!-- WHY ME -->
 <section id="why">
-  <div style="max-width:1100px; margin:0 auto;">
-    <p class="section-label" style="color:var(--copper-light);">Why Choose Luke Muga</p>
-    <h2 class="section-title">You're Not Just Buying<br><em>a Machine</em></h2>
-    <p class="section-body">You're buying expertise, reliability and a long-term partnership. Here's what sets me apart from the average machinery salesperson.</p>
+  <div style="max-width:1140px;margin:0 auto">
+    <p class="sec-label" style="color:var(--copper2)">Why Buy From Me</p>
+    <h2 class="sec-title reveal">You're Not Just Buying<br><em>a Machine</em></h2>
+    <p class="sec-body reveal" style="color:rgba(255,255,255,.55)">You're buying expertise, reliability and a long-term partnership with someone who knows exactly how the machines work.</p>
   </div>
   <div class="why-grid">
-    <div class="why-card">
-      <div class="why-num">01</div>
-      <h3>Technical Hands-On Experience</h3>
-      <p>I have personally installed and commissioned industrial equipment — so I can advise you honestly on what your application actually needs.</p>
-    </div>
-    <div class="why-card">
-      <div class="why-num">02</div>
-      <h3>Warm Network Across Kenya</h3>
-      <p>Years of building relationships with contractors, facilities managers, farmers and business owners across Nairobi and Mombasa means faster introductions and trusted referrals.</p>
-    </div>
-    <div class="why-card">
-      <div class="why-num">03</div>
-      <h3>Proven Lead Generation</h3>
-      <p>I built my own website and social media presence that generates real inbound enquiries. I can do the same for any business I work with.</p>
-    </div>
-    <div class="why-card">
-      <div class="why-num">04</div>
-      <h3>Full Sales Cycle Ownership</h3>
-      <p>From first contact through demo, negotiation, close and after-sales support — I own the entire relationship and don't drop the ball after the invoice is paid.</p>
-    </div>
-    <div class="why-card">
-      <div class="why-num">05</div>
-      <h3>Pan-African Market Exposure</h3>
-      <p>Having operated in Nigeria, Kenya and Ghana, I understand how to navigate different markets, build trust across cultures and manage cross-border deals.</p>
-    </div>
-    <div class="why-card">
-      <div class="why-num">06</div>
-      <h3>Results-Oriented Mindset</h3>
-      <p>I measure my success by revenue generated, not activity. Every call, visit and campaign is aimed at one outcome: closed business.</p>
-    </div>
+    <div class="why-card reveal"><div class="why-num">01</div><h3>Technical Installation</h3><p>I personally install and commission the equipment I sell. My advice is based on real experience, not a catalogue description.</p></div>
+    <div class="why-card reveal"><div class="why-num">02</div><h3>1-Year Warranty</h3><p>Every product comes with a genuine one-year warranty. When something goes wrong, I answer the phone — not a call centre.</p></div>
+    <div class="why-card reveal"><div class="why-num">03</div><h3>Free Nairobi Delivery</h3><p>All products delivered free within Nairobi. Nationwide delivery available at competitive rates.</p></div>
+    <div class="why-card reveal"><div class="why-num">04</div><h3>Honest Advice</h3><p>I'll tell you if a machine isn't right for your application and recommend what is — even if it costs less.</p></div>
+    <div class="why-card reveal"><div class="why-num">05</div><h3>7-Day Follow-Up</h3><p>I call every client 7 days after delivery to check everything is running well. That alone sets me apart.</p></div>
+    <div class="why-card reveal"><div class="why-num">06</div><h3>Pan-Kenya Reach</h3><p>Nairobi, Mombasa and upcountry clients served. I know the logistics and how to get equipment to you reliably.</p></div>
   </div>
 </section>
 
-<!-- TESTIMONIALS -->
 <section id="testimonials">
-  <div style="max-width:1100px; margin:0 auto;">
-    <p class="section-label">Client Feedback</p>
-    <h2 class="section-title">What Clients <em>Say</em></h2>
+  <div style="max-width:1140px;margin:0 auto">
+    <p class="sec-label">Client Feedback</p>
+    <h2 class="sec-title reveal">What Clients <em>Say</em></h2>
   </div>
   <div class="testi-grid">
-    <div class="testi-card">
-      <p>Luke didn't just sell us an elevator — he came to site, assessed the space, and handled the installation himself. The machine has been running without issues for over a year. Exactly what we needed.</p>
-      <div class="testi-author">Construction Director <span>— Nairobi Developer</span></div>
-    </div>
-    <div class="testi-card">
-      <p>Most sales people disappear after the cheque clears. Luke followed up weeks after installation to make sure everything was running well. That kind of service is rare in Kenya.</p>
-      <div class="testi-author">Facilities Manager <span>— Mombasa Hotel</span></div>
-    </div>
-    <div class="testi-card">
-      <p>We reached out to three suppliers. Luke was the only one who came to our site and gave us a clear recommendation backed by real technical knowledge. Easy decision in the end.</p>
-      <div class="testi-author">Operations Manager <span>— Nairobi Industrial Client</span></div>
-    </div>
+    <div class="testi-card reveal"><p>Luke didn't just sell us the equipment — he came to site, assessed the space, and handled installation himself. The machine has been running without issues for over a year.</p><div class="testi-author">Construction Director <span>— Nairobi Developer</span></div></div>
+    <div class="testi-card reveal"><p>Most sales people disappear after the cheque clears. Luke followed up weeks after delivery to make sure everything was running well. That kind of service is rare in Kenya.</p><div class="testi-author">Facilities Manager <span>— Mombasa Hotel</span></div></div>
+    <div class="testi-card reveal"><p>We reached out to three suppliers. Luke was the only one who came to our site and gave us a recommendation backed by real technical knowledge. Easy decision.</p><div class="testi-author">Operations Manager <span>— Nairobi Industrial Firm</span></div></div>
   </div>
 </section>
 
-<!-- CONTACT / LEAD FORM -->
-<section id="contact" style="padding: 90px 5vw;">
-  <div class="contact-wrapper">
-    <div class="contact-info">
-      <p class="section-label" style="color:var(--copper-light);">Get In Touch</p>
-      <h2 class="section-title" style="color:#fff;">Let's Talk About<br><em>Your Requirements</em></h2>
-      <p class="section-body">Whether you need a specific machine, want a site consultation, or are looking for a long-term machinery supply partner — I'm ready to help. Fill in the form and I'll respond within 2 hours during business hours.</p>
-      <div class="contact-detail">
-        <div class="icon">📞</div>
-        <div>
-          <strong style="color:#fff; display:block;">Call / WhatsApp</strong>
-          <a href="tel:+254711378910">+254 711 378 910</a>
-        </div>
-      </div>
-      <div class="contact-detail">
-        <div class="icon">✉️</div>
-        <div>
-          <strong style="color:#fff; display:block;">Email</strong>
-          <a href="mailto:advancedpointltd@hotmail.com">advancedpointltd@hotmail.com</a>
-        </div>
-      </div>
-      <div class="contact-detail">
-        <div class="icon">📍</div>
-        <div>
-          <strong style="color:#fff; display:block;">Location</strong>
-          <span>Nairobi, Kenya (Nationwide delivery)</span>
-        </div>
-      </div>
-      <div class="contact-detail">
-        <div class="icon">🕐</div>
-        <div>
-          <strong style="color:#fff; display:block;">Business Hours</strong>
-          <span>Mon–Sat, 8:00 AM – 7:00 PM</span>
-        </div>
-      </div>
+<section id="contact">
+  <div class="contact-wrap">
+    <div class="contact-info reveal">
+      <p class="sec-label" style="color:var(--copper2)">Get In Touch</p>
+      <h2 class="sec-title">Let's Talk About<br><em>Your Requirements</em></h2>
+      <p class="sec-body">Fill in the form and I'll respond within 2 hours. Or WhatsApp me directly for the fastest response.</p>
+      <div class="c-detail"><div class="icon">📞</div><div><strong style="color:#fff;display:block">Call / WhatsApp</strong><a href="tel:+254711378910">+254 711 378 910</a></div></div>
+      <div class="c-detail"><div class="icon">✉️</div><div><strong style="color:#fff;display:block">Email</strong><a href="mailto:advancedpointltd@hotmail.com">advancedpointltd@hotmail.com</a></div></div>
+      <div class="c-detail"><div class="icon">📍</div><div><strong style="color:#fff;display:block">Location</strong><span>Nairobi, Kenya — Nationwide delivery</span></div></div>
+      <div class="c-detail"><div class="icon">🕐</div><div><strong style="color:#fff;display:block">Hours</strong><span>Mon–Sat, 8:00 AM – 7:00 PM</span></div></div>
     </div>
-    <div class="lead-form" id="leadFormWrapper">
+    <div class="lead-form reveal">
       <h3>Request a Quote</h3>
-      <p class="sub">Tell me what you need — I'll get back to you within 2 hours.</p>
+      <p class="sub">Tell me what you need — I'll respond within 2 hours.</p>
       <form id="leadForm" onsubmit="submitForm(event)">
         <div class="form-row">
-          <div class="form-group">
-            <label for="fname">First Name *</label>
-            <input type="text" id="fname" required placeholder="James">
-          </div>
-          <div class="form-group">
-            <label for="lname">Last Name *</label>
-            <input type="text" id="lname" required placeholder="Kariuki">
-          </div>
+          <div class="form-group"><label>First Name *</label><input type="text" required placeholder="James"></div>
+          <div class="form-group"><label>Last Name *</label><input type="text" required placeholder="Kariuki"></div>
         </div>
+        <div class="form-group"><label>Phone / WhatsApp *</label><input type="tel" required placeholder="+254 700 000 000"></div>
+        <div class="form-group"><label>Email</label><input type="email" placeholder="james@company.co.ke"></div>
         <div class="form-group">
-          <label for="phone">Phone / WhatsApp *</label>
-          <input type="tel" id="phone" required placeholder="+254 700 000 000">
-        </div>
-        <div class="form-group">
-          <label for="email">Email Address</label>
-          <input type="email" id="email" placeholder="james@company.co.ke">
-        </div>
-        <div class="form-group">
-          <label for="category">Machine Category *</label>
-          <select id="category" required>
+          <label>Machine Category *</label>
+          <select required>
             <option value="" disabled selected>Select category...</option>
-            <option>Power Generators</option>
-            <option>Cleaning Machines (Floor Scrubbers, Sweepers)</option>
-            <option>Construction Machines</option>
-            <option>Power Tools & Equipment</option>
-            <option>Garage Equipment</option>
-            <option>Agricultural Machines</option>
+            <option>Power Generators</option><option>Cleaning Machines</option>
+            <option>Construction Machines</option><option>Garage Equipment</option>
+            <option>Agricultural Machines</option><option>Power Tools</option>
             <option>Not Sure — Need Advice</option>
           </select>
         </div>
-        <div class="form-group">
-          <label for="message">Tell me more about your requirement</label>
-          <textarea id="message" placeholder="E.g. I need a 15KVA silent generator for a school in Karen..."></textarea>
-        </div>
+        <div class="form-group"><label>Your Requirement</label><textarea placeholder="E.g. I need a 15KVA silent generator for a hotel in Westlands..."></textarea></div>
         <button type="submit" class="form-submit">Send My Request →</button>
         <p class="form-note">🔒 Your details are never shared. No spam, ever.</p>
       </form>
       <div class="form-success" id="formSuccess">
         <div class="check">✅</div>
         <h4>Request Received!</h4>
-        <p>Thanks! I'll call or WhatsApp you within 2 hours. In the meantime, feel free to message me directly.</p>
-        <a href="https://wa.me/254711378910" target="_blank" style="display:inline-block;margin-top:16px;background:var(--copper);color:#fff;padding:12px 24px;border-radius:6px;text-decoration:none;font-weight:700;">Open WhatsApp →</a>
+        <p>I'll call or WhatsApp you within 2 hours.</p>
+        <a href="https://wa.me/254711378910" target="_blank" style="display:inline-block;margin-top:14px;background:var(--copper);color:#fff;padding:11px 22px;border-radius:6px;font-weight:700">Open WhatsApp →</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- FOOTER -->
 <footer>
-  <div>© 2026 Luke Muga · Industrial Machinery Sales, Nairobi Kenya</div>
-  <div>
-    <a href="tel:+254711378910">+254 711 378 910</a> &nbsp;·&nbsp;
-    <a href="https://wa.me/254711378910" target="_blank">WhatsApp</a> &nbsp;·&nbsp;
-    <a href="https://advancedpointltd.com" target="_blank">advancedpointltd.com</a>
-  </div>
+  <div>© 2026 Luke Muga · Industrial Machinery Sales, Kenya</div>
+  <div><a href="tel:+254711378910">+254 711 378 910</a> &nbsp;·&nbsp; <a href="https://wa.me/254711378910" target="_blank">WhatsApp</a> &nbsp;·&nbsp; <a href="https://advancedpointltd.com" target="_blank">advancedpointltd.com</a></div>
 </footer>
 
-<!-- FLOATING WHATSAPP BUTTON -->
 <a class="wa-float" href="https://wa.me/254711378910?text=Hi%20Luke%2C%20I%20need%20industrial%20machinery" target="_blank" title="Chat on WhatsApp">
-  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
-  </svg>
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
 </a>
 
-<!-- SCROLL REVEAL -->
 <script>
-function submitForm(e) {
-  e.preventDefault();
-  document.getElementById('leadForm').style.display = 'none';
-  document.getElementById('formSuccess').style.display = 'block';
-  // In production, replace with a Formspree / EmailJS / WhatsApp redirect
+// NAV
+document.getElementById('hamburger').addEventListener('click',()=>{
+  document.getElementById('navLinks').classList.toggle('open')
+})
+
+// CATEGORY FILTER
+const catMap = {gen:'s-gen',clean:'s-clean',const:'s-const',garage:'s-garage',agri:'s-agri',tools:'s-tools'}
+
+function filterCat(cat, btn){
+  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'))
+  btn.classList.add('active')
+  document.getElementById('searchInput').value=''
+  document.getElementById('noResults').classList.remove('show')
+  // Reset all card visibility
+  document.querySelectorAll('.product-card').forEach(c=>c.classList.remove('hidden'))
+  if(cat==='all'){
+    Object.values(catMap).forEach(id=>{
+      document.getElementById(id).classList.remove('hidden')
+    })
+  } else {
+    Object.entries(catMap).forEach(([k,id])=>{
+      const sec = document.getElementById(id)
+      k===cat ? sec.classList.remove('hidden') : sec.classList.add('hidden')
+    })
+  }
 }
 
-// Simple scroll-reveal
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(el => {
-    if (el.isIntersecting) {
-      el.target.style.opacity = '1';
-      el.target.style.transform = 'translateY(0)';
-    }
-  });
-}, { threshold: 0.1 });
+// SEARCH
+function doSearch(){
+  const q = document.getElementById('searchInput').value.trim().toLowerCase()
+  if(!q){ filterCat('all', document.querySelector('.filter-btn')); return }
+  // Remove filter active state
+  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'))
+  let total=0
+  Object.values(catMap).forEach(id=>{
+    const sec = document.getElementById(id)
+    let hits=0
+    sec.querySelectorAll('.product-card').forEach(card=>{
+      const searchable = (card.dataset.tags||'') + ' ' + (card.querySelector('.prod-name')?.textContent||'')
+      if(searchable.toLowerCase().includes(q)){
+        card.classList.remove('hidden'); hits++; total++
+      } else {
+        card.classList.add('hidden')
+      }
+    })
+    hits>0 ? sec.classList.remove('hidden') : sec.classList.add('hidden')
+  })
+  document.getElementById('noResults').classList.toggle('show', total===0)
+}
+document.getElementById('searchInput').addEventListener('keydown',e=>{ if(e.key==='Enter') doSearch() })
 
-document.querySelectorAll('.product-card, .why-card, .testi-card, .about-card').forEach(el => {
-  el.style.opacity = '0';
-  el.style.transform = 'translateY(24px)';
-  el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
-  observer.observe(el);
-});
+// WA QUOTE
+function wa(product, price){
+  const msg = encodeURIComponent(`Hi Luke, I'd like a quote for:\n\n*${product}*\nListed price: KSh ${price}\n\nPlease confirm availability and delivery.`)
+  window.open(`https://wa.me/254711378910?text=${msg}`,'_blank')
+}
+
+// FORM
+function submitForm(e){
+  e.preventDefault()
+  document.getElementById('leadForm').style.display='none'
+  document.getElementById('formSuccess').style.display='block'
+}
+
+// SCROLL REVEAL
+const obs = new IntersectionObserver(entries=>{
+  entries.forEach(el=>{ if(el.isIntersecting) el.target.classList.add('in') })
+},{threshold:0.08})
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el))
 </script>
-
 </body>
 </html>
